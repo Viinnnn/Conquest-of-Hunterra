@@ -33009,11 +33009,11 @@ file = "config/paxi/resourcepacks/thogsTextures/assets/create/textures/item/gogg
 hash = "14f2a5d7124826fce6bf4c548c8c13875427c0bd160638e0cf028d2ff1f7d7f3"
 
 [[files]]
-file = "config/paxi/resourcepacks/thogsTextures/assets/create_ironworks/textures/bronze_sword.png"
+file = "config/paxi/resourcepacks/thogsTextures/assets/create_ironworks/textures/item/bronze_sword.png"
 hash = "5dea0bcbe5fecd5a957bf883aea51321ef5265d220c6d6f3a5669a3eb3d9677b"
 
 [[files]]
-file = "config/paxi/resourcepacks/thogsTextures/assets/create_ironworks/textures/katana.png"
+file = "config/paxi/resourcepacks/thogsTextures/assets/create_ironworks/textures/item/katana.png"
 hash = "c622a189df7e128a442db3f9bd89bf2b22a8936060e252593432e81bded6695e"
 
 [[files]]
@@ -35000,11 +35000,6 @@ hash = "d3237427c060742b9b724e0a65d57074c430f06d4f3dadf857ea5252602c8fe4"
 metafile = true
 
 [[files]]
-file = "mods/get-off-my-lawn-reserved.pw.toml"
-hash = "08fd6b35eea4fcfbf72548afe14bfc378a55f57a2f81e544ed63a31ddaf445e6"
-metafile = true
-
-[[files]]
 file = "mods/gravestones-1.2.6+1.20.1+A.jar"
 hash = "2d8319eebd4d2a67e65551f3006016ae6e07815a6a801a2bdabf1fa07f8b5545"
 
@@ -35084,6 +35079,10 @@ metafile = true
 
 [[files]]
 file = "mods/lighty-fabric-2.1.3+1.20.1.jar"
+hash = "40c5171d742f2712a9fc04b289b5fb6354271dd66bd49936e517c7304edb752a"
+
+[[files]]
+file = "mods/lighty-fabric-2.1.3+1.20.1.jar.duplicate"
 hash = "40c5171d742f2712a9fc04b289b5fb6354271dd66bd49936e517c7304edb752a"
 
 [[files]]
@@ -35299,15 +35298,6 @@ file = "mods/voicechat-fabric-1.20.1-2.6.6.jar"
 hash = "2f3a793a86d044f5cead52566a9c740e4378ec641cf515656134e2bf92a55812"
 
 [[files]]
-file = "mods/way2wayfabric.pw.toml"
-hash = "65b3ff569e1e0e39bc55c3227ba174a91186fdda6db697b05207a8578737a461"
-metafile = true
-
-[[files]]
-file = "mods/waystones-fabric-1.20.1-14.1.17.jar"
-hash = "c52b67d815020c393df2c645ce8323c112cad6e1fdabbcb709e7ba87c2c33b6b"
-
-[[files]]
 file = "mods/welcomescreen.pw.toml"
 hash = "26c5af3c02f437cc1d240491f24bf5654ac04b6e027c46c3637ebe28c831b363"
 metafile = true
@@ -35374,6 +35364,10 @@ hash = "9b2e18227a0474c234d9427ca86a23fa9c71d439cdeac45d2447f30af64dae37"
 file = "resourcepacks/fresh-moves.pw.toml"
 hash = "d22bff8a4ecb807d779784716ad315466778d0457b0d734eeeb6ff7f5a296a3f"
 metafile = true
+
+[[files]]
+file = "servers.dat"
+hash = "586bc2ce330f4baebf9fa752cf6a1399704c9cb5518565c69c4e8d1d85166157"
 
 [[files]]
 file = "shaderpacks/Bliss-Shader-For_ArdaCraft.txt"
