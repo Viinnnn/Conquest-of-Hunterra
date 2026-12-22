@@ -1,12 +1,12 @@
 name = "Conquest Of Hunterra Modpack"
 author = "Hunterra Team"
-version = "4.0.3"
+version = "4.1.5"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "7c5d824044d77d6ee407415ee7faddf23b842f8ee962fefaac17ad85a84e8f0f"
+hash = "c359c5cca6a353964ce5612759d9f18f5d0d10344d6c07f4767c9244fded3436"
 
 [versions]
 fabric = "0.19.5"

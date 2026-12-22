@@ -1001,10 +1001,6 @@ file = "config/paxi/resourcepacks/Afixpack.zip"
 hash = "e18454f91079122ca919f7fa3fe380378154d8f14ef8a7c325638de8619e8f45"
 
 [[files]]
-file = "config/paxi/resourcepacks/COHRP-V22.zip"
-hash = "4105a923e183aab70e97591500fad10cbae20cf5d9a286f271316ddf8a56d66e"
-
-[[files]]
 file = "config/paxi/resourcepacks/COHRP-V22/assets/advancementplaques/sounds.json"
 hash = "f100cd7674bee3bc19591342b7bb2e903ab768ea0a3a19f8845fc96604d7111d"
 
@@ -9959,6 +9955,22 @@ hash = "a3d3431d5eb3585d47adb26c1c623f73924c21c71ca31eaad204212d0fcfa105"
 [[files]]
 file = "config/paxi/resourcepacks/COHRP-V22/assets/farmersdelight/textures/block/rice_bale_top.png"
 hash = "ff5bcb69a324668a3750ca75e0180c7590da57dc5de438236eebd770f7c4710d"
+
+[[files]]
+file = "config/paxi/resourcepacks/COHRP-V22/assets/farmersdelight/textures/block/rice_panicles_stage0.png"
+hash = "61fb84f4dff8f7f96f5e08a756fc4b0eee0f6ba046f33235dd349fb50b7bba4e"
+
+[[files]]
+file = "config/paxi/resourcepacks/COHRP-V22/assets/farmersdelight/textures/block/rice_panicles_stage1.png"
+hash = "d972b883dc89ed41e861b06c8c0828e5d8222a20e3495693b21101fd05dae488"
+
+[[files]]
+file = "config/paxi/resourcepacks/COHRP-V22/assets/farmersdelight/textures/block/rice_panicles_stage2.png"
+hash = "0fc191eac71c646813e659bffb4c52b9c0da364823ce62accfbb826de4a19495"
+
+[[files]]
+file = "config/paxi/resourcepacks/COHRP-V22/assets/farmersdelight/textures/block/rice_panicles_stage3.png"
+hash = "901c5573fb62db4b8d0753bb09f4174f845673e6066c1f60abee1f30b5ff26d5"
 
 [[files]]
 file = "config/paxi/resourcepacks/COHRP-V22/assets/farmersdelight/textures/block/rice_stage0.png"
@@ -33001,24 +33013,196 @@ file = "config/paxi/resourcepacks/S&CRP 1.20-1.1.1.zip"
 hash = "7b23660fad32b0ee4bf5e8225300bd30dfe4dd0adf5968011dce5fc3befa9dbd"
 
 [[files]]
-file = "config/paxi/resourcepacks/cowboy_hat/assets/create/models/block/goggles.json"
+file = "config/paxi/resourcepacks/thogsTextures/assets/create/models/block/goggles.json"
 hash = "3ef6aff3bb9ba81fe32a1ae77bcb03165c20a0c4b8db4a2e51b8157f7ea86799"
 
 [[files]]
-file = "config/paxi/resourcepacks/cowboy_hat/assets/create/models/item/goggles.json"
+file = "config/paxi/resourcepacks/thogsTextures/assets/create/models/item/goggles.json"
 hash = "bdd96a77f143c70ecfbb1dfb20a65a3b76bc1a97ae714d2e3687bf5834ec7a37"
 
 [[files]]
-file = "config/paxi/resourcepacks/cowboy_hat/assets/create/textures/item/goggles.png"
+file = "config/paxi/resourcepacks/thogsTextures/assets/create/textures/item/goggles.png"
 hash = "14f2a5d7124826fce6bf4c548c8c13875427c0bd160638e0cf028d2ff1f7d7f3"
 
 [[files]]
-file = "config/paxi/resourcepacks/cowboy_hat/pack.mcmeta"
+file = "config/paxi/resourcepacks/thogsTextures/assets/create_ironworks/textures/bronze_sword.png"
+hash = "5dea0bcbe5fecd5a957bf883aea51321ef5265d220c6d6f3a5669a3eb3d9677b"
+
+[[files]]
+file = "config/paxi/resourcepacks/thogsTextures/assets/create_ironworks/textures/katana.png"
+hash = "c622a189df7e128a442db3f9bd89bf2b22a8936060e252593432e81bded6695e"
+
+[[files]]
+file = "config/paxi/resourcepacks/thogsTextures/pack.mcmeta"
 hash = "3de21f93c28041c7280c96b1b71b14c637e472990de159c43bf20866a9689add"
 
 [[files]]
-file = "config/paxi/resourcepacks/wild_west_tunes.zip"
-hash = "bd9e015bd770e3fd421e19fb38d11f641dcfbfdf8af731ab138f34f0bcae79d2"
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds.json"
+hash = "f328c1e7a9877bb4a7251486fe129661dc6c4dbdd40d86a920d0086d4e53645e"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/an_ordinary_day.ogg"
+hash = "ab665a62fe483dacf9fbdae56de57851bb7ab3dd2a6fd94dc50314561c9e14c5"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/ancestry.ogg"
+hash = "2ffd15042df73ee14f7e2add9f81f0f5fa219bee1bb63b1cdc48b06e3a78a39f"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/calm4.ogg"
+hash = "82c5fca2fc531b331a0742712e9467d8f6dc1a9f3cefdf5dda49f1ecec1f77cd"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/calm5.ogg"
+hash = "61a12e0476ab33a3821ea7aac32da1b24e27ad4b3d077da805e65e9fa0f36aa3"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/calm6.ogg"
+hash = "6582e1f3fcfe3b87c171d4ce5ae564df1a9da86cddc7b0274df19fd387ed05d7"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/comforting_memories.ogg"
+hash = "b1a54f0b6afbd03d05f2b51ed7c81db75ff8f095ad28e11a8f305031ca6e7c1d"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/end/boss.ogg"
+hash = "9d46844209dd35272a38bec84115b30212c56aafa1438e035456e7dccf6fa91a"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/end/end.ogg"
+hash = "01609416f989c0cf837400ef63e185c285749928c17c9a6fbf29a2df4ec9556d"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/floating_dream.ogg"
+hash = "273e31f95432e26be3242c1ad50f9705807c852cd14a9373d7b1c033490a46d2"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/hal1.ogg"
+hash = "fd33850416967a778128a42ceb3a1c9a6dd46f29ac5d3c5740f4d1d3be6b19b8"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/hal2.ogg"
+hash = "dead57679a25ba6d472fd7f463ee7c61fec793a7f0550a4aaa08c149416ebe38"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/hal3.ogg"
+hash = "c63f44b23046efa8cd42816bbb109562cfd49b66082b3d7b78cfc1e499f4a8cf"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/hal4.ogg"
+hash = "fad9194f5ceca91223e05025a1d64a44fd513d7e647b708099c1438f29881c12"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/hal5.ogg"
+hash = "b7a8f4e99433687ae825b2b7c8e9897e5d2e88182e5d45fc42626484744089e1"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/infinite_amethyst.ogg"
+hash = "c94ae9be43215d02fffcd6291a42e65c35a54c3c5cf560e0ec5f6930405baa64"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/left_to_bloom.ogg"
+hash = "700f05fcfac58630b308bbd59eaf69d2455c81147a4da105a74499f98a3b90ec"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/nether/crimson_forest/chrysopoeia.ogg"
+hash = "b942a20cca0830ef6ced0750b92d91a7deb690371703bcbd1620fc39b9162fb6"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/nether/nether1.ogg"
+hash = "43ca7f99754223b20fda53d9c66c24ae490d903eff5846e03f565df3e64edc54"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/nether/nether2.ogg"
+hash = "1a84551a0f010b1a2dc876a518699415a43bc942d5eaa92d058414eef3da364f"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/nether/nether3.ogg"
+hash = "4b3b5b8266359d55bf4b2fa8fc7c00e85766b26d18e25c956401919ad52c43d7"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/nether/nether4.ogg"
+hash = "8341c25b3c5eeb1d40f57cc54f75f591ddd18079f0753dbe5e90bdf1bb47c063"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/nether/nether_wastes/rubedo.ogg"
+hash = "a664b891ea5e2da8b953f5e06e77a25c2e67de1b4cfe5e791db6407f0726a6b2"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/nether/soulsand_valley/so_below.ogg"
+hash = "0a3912b9cd9db2fd4e097d7c0894d9011279843a512f1cc57c767712a821b517"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/nuance1.ogg"
+hash = "333388fd91cda7c57cb2851455437955d4d2d3bcfc4768c0f99efa2bf58defc0"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/nuance2.ogg"
+hash = "5d0cdef67a4ad5c3054a1ca57dc57d112f4c0089cb26a874f46a3b57a80fd5ad"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/one_more_day.ogg"
+hash = "c1adba2f41062a17bbd393eaf08f054363f10f4bb9ae981c246b2041d96e2004"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/piano1.ogg"
+hash = "8bfc417d9c8c94e29382da62e5261762b3a44b7e0448d871055f0f05df480c39"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/piano2.ogg"
+hash = "4281cd713c92dca6711379960e85f662f9baea220dce9bd13693ba9561195cdd"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/piano3.ogg"
+hash = "cf4ac9066c3aae694ef4d2bdaff1df8cb52c3e5b49bf487f4b794b85cc1e34bb"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/stand_tall.ogg"
+hash = "95d272fd68221ff26bbbffca54f3e6d201502cf64b46333ff14ac743b3490894"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/swamp/aerie.ogg"
+hash = "6aef5b7fa77d3433b6c3086772570988f63c49fa23f3a7619e649bea156d9271"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/swamp/firebugs.ogg"
+hash = "6a04e9c224ca6047b3c12b4b9baf346e53736c65a7f1c2d013a9059b0c8874d1"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/swamp/labyrinthine.ogg"
+hash = "2183c12e40bd78f8d8ae6101f7b153d65209edc640fc2eabe6921b485324e103"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/unused/calm1.ogg"
+hash = "8b620a421232d8dee1377002346dc8fc025482e776f13740ef31d39f461e10d0"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/unused/calm2.ogg"
+hash = "b874f5fb45db12d31695a43a174dc32414b9bca8782835af5441a680b16a93f3"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/water/axolotl.ogg"
+hash = "1cce036a65dead409fd85caadc85d3cc9be89199edfda47c60b12fcbf8ebd538"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/water/dragon_fish.ogg"
+hash = "716a83ebc0f3e6449eda6feb201c585e7a794d08b3a42c978d565965da6d4ba1"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/water/shuniji.ogg"
+hash = "523e4faf005482dcacb31016b27dba2313453f96db794aca95cef372ec784512"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/wawawa.ogg"
+hash = "98ff2a6fe1e1ab23e1e10bcef07e3c5cb979a573f2e2934442ef605924b55781"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/assets/minecraft/sounds/wending.ogg"
+hash = "f2ad5cb57f81bcafc19543e53572c0e3a14f794fbff96fd4817422fd194118fc"
+
+[[files]]
+file = "config/paxi/resourcepacks/wild_west_tunes/pack.mcmeta"
+hash = "925a274885f020c662654759824c086571ad16de1837793f2c92d7911c0d8774"
 
 [[files]]
 file = "config/pehkui/config.json"
@@ -34836,11 +35020,6 @@ hash = "d3237427c060742b9b724e0a65d57074c430f06d4f3dadf857ea5252602c8fe4"
 metafile = true
 
 [[files]]
-file = "mods/get-off-my-lawn-reserved.pw.toml"
-hash = "08fd6b35eea4fcfbf72548afe14bfc378a55f57a2f81e544ed63a31ddaf445e6"
-metafile = true
-
-[[files]]
 file = "mods/gravestones-1.2.6+1.20.1+A.jar"
 hash = "2d8319eebd4d2a67e65551f3006016ae6e07815a6a801a2bdabf1fa07f8b5545"
 
@@ -34920,6 +35099,10 @@ metafile = true
 
 [[files]]
 file = "mods/lighty-fabric-2.1.3+1.20.1.jar"
+hash = "40c5171d742f2712a9fc04b289b5fb6354271dd66bd49936e517c7304edb752a"
+
+[[files]]
+file = "mods/lighty-fabric-2.1.3+1.20.1.jar.duplicate"
 hash = "40c5171d742f2712a9fc04b289b5fb6354271dd66bd49936e517c7304edb752a"
 
 [[files]]
@@ -35135,15 +35318,6 @@ file = "mods/voicechat-fabric-1.20.1-2.6.6.jar"
 hash = "2f3a793a86d044f5cead52566a9c740e4378ec641cf515656134e2bf92a55812"
 
 [[files]]
-file = "mods/way2wayfabric.pw.toml"
-hash = "65b3ff569e1e0e39bc55c3227ba174a91186fdda6db697b05207a8578737a461"
-metafile = true
-
-[[files]]
-file = "mods/waystones-fabric-1.20.1-14.1.17.jar"
-hash = "c52b67d815020c393df2c645ce8323c112cad6e1fdabbcb709e7ba87c2c33b6b"
-
-[[files]]
 file = "mods/welcomescreen.pw.toml"
 hash = "26c5af3c02f437cc1d240491f24bf5654ac04b6e027c46c3637ebe28c831b363"
 metafile = true
@@ -35210,6 +35384,10 @@ hash = "9b2e18227a0474c234d9427ca86a23fa9c71d439cdeac45d2447f30af64dae37"
 file = "resourcepacks/fresh-moves.pw.toml"
 hash = "d22bff8a4ecb807d779784716ad315466778d0457b0d734eeeb6ff7f5a296a3f"
 metafile = true
+
+[[files]]
+file = "servers.dat"
+hash = "586bc2ce330f4baebf9fa752cf6a1399704c9cb5518565c69c4e8d1d85166157"
 
 [[files]]
 file = "shaderpacks/Bliss-Shader-For_ArdaCraft.txt"
