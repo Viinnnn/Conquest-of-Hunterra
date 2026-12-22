@@ -1,0 +1,13 @@
+name = "SmitherZ"
+filename = "smitherz-1.0.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "93c724bb8822d3905bd88e2e5693182c698fbcb6"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5233355
+project-id = 949359

@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "overrides": {
+	"interiors": {
+	  "-depends": {
+		"create": "IGNORE"
+	  }
+	}
+  }
+}

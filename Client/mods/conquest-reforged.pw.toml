@@ -1,0 +1,13 @@
+name = "Conquest Reforged"
+filename = "ConquestReforged-fabric-1.20.1-1.4.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "385fc4f98dbba55d65c4adb37c3b504200fee54b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7208296
+project-id = 250077

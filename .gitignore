@@ -1,0 +1,7 @@
+logs/
+crash-reports/
+screenshots/
+saves/
+.DS_Store
+Thumbs.db
+*.log

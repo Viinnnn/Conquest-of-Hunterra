@@ -1,0 +1,13 @@
+name = "WelcomeScreen"
+filename = "welcomescreen-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "2202ad35f3a830a237784e9507f406fad836d735"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 4832948
+project-id = 909161

@@ -1,0 +1,13 @@
+name = "Tavern Tokens"
+filename = "taverntokens-fabric-1.20.1-1.0.7.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "d0fe49c149bb7753b8b918e4c95f966857d7f64b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6587660
+project-id = 1014767

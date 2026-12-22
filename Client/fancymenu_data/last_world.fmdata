@@ -1,0 +1,7 @@
+type = last_world
+
+last_world {
+  is_server = false
+  world = C:/Users/redbl/AppData/Roaming/ModrinthApp/profiles/COH (1)/saves/New World
+}
+

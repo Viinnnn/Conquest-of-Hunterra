@@ -1,0 +1,865 @@
+{
+  "profession": "minecraft:librarian",
+  "removeOtherTrades": true,
+  "maxTrades": 2,
+  "trades": [
+    {
+      "offer": {
+        "itemKey": "minecraft:paper",
+        "amount": 24,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "numismatics:bevel",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 2,
+      "maxUses": 16,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "minecraft:librarian_emerald_for_paper"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:enchanted_book",
+        "amount": 1,
+        "priceModifier": 0,
+		 "semiRandomEnchantments": 
+		 [
+		 {
+		 "enchantmentKey": "create:capacity",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "create:potato_recovery",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "farmersdelight:backstabbing",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:aqua_affinity",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:bane_of_arthropods",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:binding_curse",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:blast_protection",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:depth_strider",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:fire_aspect",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:fire_protection",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:impaling",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:knockback",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:looting",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:loyalty",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:luck_of_the_sea",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:lure",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:piercing",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:power",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:projectile_protection",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:protection",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:punch",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:quick_charge",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:respiration",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:riptide",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:sharpness",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:smite",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:sweeping",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:thorns",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:vanishing_curse",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "origins:water_protection",
+		 "enchantmentLevel": 1
+		 }
+		 ]
+      },
+      "request": {
+        "itemKey": "numismatics:sprocket",
+        "amount": 17,
+        "priceModifier": 0
+      },
+      "additionalRequest": {
+        "itemKey": "minecraft:book",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 1,
+      "maxUses": 12,
+      "priceMultiplier": 0.2,
+      "demand": 1,
+      "tradeLevel": 1,
+      "UTID": "minecraft:librarian_enchanted_book_for_emerald_and_book"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:enchanted_book",
+        "amount": 1,
+        "priceModifier": 0,
+		 "semiRandomEnchantments": 
+		 [
+		 {
+		 "enchantmentKey": "minecraft:efficiency",
+		 "enchantmentLevel": 5
+		 },
+		 {
+		 "enchantmentKey": "minecraft:feather_falling",
+		 "enchantmentLevel": 4
+		 },
+		 {
+		 "enchantmentKey": "minecraft:fortune",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:infinity",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:looting",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:mending",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:silk_touch",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:unbreaking",
+		 "enchantmentLevel": 3
+		 }
+		 ]
+      },
+      "request": {
+        "itemKey": "numismatics:crown",
+        "amount": 3,
+        "priceModifier": 0
+      },
+      "additionalRequest": {
+        "itemKey": "minecraft:book",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 1,
+      "maxUses": 3,
+      "priceMultiplier": 0.4,
+      "demand": 3,
+      "tradeLevel": 5,
+      "UTID": "minecraft:librarian_enchanted_book_for_emerald_and_book"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:bookshelf",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "numismatics:bevel",
+        "amount": 9,
+        "priceModifier": 0
+      },
+      "tradeExp": 1,
+      "maxUses": 12,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 1,
+      "UTID": "minecraft:librarian_bookshelf_for_emerald"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:book",
+        "amount": 4,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "numismatics:bevel",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 10,
+      "maxUses": 12,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 2,
+      "UTID": "minecraft:librarian_emerald_for_book"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:enchanted_book",
+        "amount": 1,
+        "priceModifier": 0,
+         "semiRandomEnchantments": 
+		 [
+		 {
+		 "enchantmentKey": "create:capacity",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "create:potato_recovery",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "farmersdelight:backstabbing",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:aqua_affinity",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:bane_of_arthropods",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:binding_curse",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:blast_protection",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:depth_strider",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:feather_falling",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:fire_aspect",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:fire_protection",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:frost_walker",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:impaling",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:knockback",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:loyalty",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:luck_of_the_sea",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:lure",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:piercing",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:power",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:projectile_protection",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:protection",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:punch",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:quick_charge",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:respiration",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:riptide",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:sharpness",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:smite",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:sweeping",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:thorns",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:vanishing_curse",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "origins:water_protection",
+		 "enchantmentLevel": 2
+		 }
+		 ]
+      },
+      "request": {
+        "itemKey": "numismatics:sprocket",
+        "amount": 24,
+        "priceModifier": 0
+      },
+      "additionalRequest": {
+        "itemKey": "minecraft:book",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 5,
+      "maxUses": 12,
+      "priceMultiplier": 0.2,
+      "demand": 1,
+      "tradeLevel": 2,
+      "UTID": "minecraft:librarian_enchanted_book_for_emerald_and_book"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:lantern",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "numismatics:bevel",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 5,
+      "maxUses": 12,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 2,
+      "UTID": "minecraft:librarian_lantern_for_emerald"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:ink_sac",
+        "amount": 5,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "numismatics:bevel",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 20,
+      "maxUses": 12,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 3,
+      "UTID": "minecraft:librarian_emerald_for_ink_sac"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:enchanted_book",
+        "amount": 1,
+        "priceModifier": 0,
+         "semiRandomEnchantments": 
+		 [
+		 {
+		 "enchantmentKey": "create:capacity",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "create:potato_recovery",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "farmersdelight:backstabbing",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:aqua_affinity",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:bane_of_arthropods",
+		 "enchantmentLevel": 5
+		 },
+		 {
+		 "enchantmentKey": "minecraft:binding_curse",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:blast_protection",
+		 "enchantmentLevel": 4
+		 },
+		 {
+		 "enchantmentKey": "minecraft:channeling",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:depth_strider",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:feather_falling",
+		 "enchantmentLevel": 4
+		 },
+		 {
+		 "enchantmentKey": "minecraft:fire_aspect",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:fire_protection",
+		 "enchantmentLevel": 4
+		 },
+		 {
+		 "enchantmentKey": "minecraft:flame",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:frost_walker",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:impaling",
+		 "enchantmentLevel": 5
+		 },
+		 {
+		 "enchantmentKey": "minecraft:infinity",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:knockback",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:loyalty",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:luck_of_the_sea",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:lure",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:piercing",
+		 "enchantmentLevel": 4
+		 },
+		 {
+		 "enchantmentKey": "minecraft:power",
+		 "enchantmentLevel": 5
+		 },
+		 {
+		 "enchantmentKey": "minecraft:projectile_protection",
+		 "enchantmentLevel": 4
+		 },
+		 {
+		 "enchantmentKey": "minecraft:protection",
+		 "enchantmentLevel": 4
+		 },
+		 {
+		 "enchantmentKey": "minecraft:punch",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:quick_charge",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:respiration",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:riptide",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:sharpness",
+		 "enchantmentLevel": 5
+		 },
+		 {
+		 "enchantmentKey": "minecraft:smite",
+		 "enchantmentLevel": 5
+		 },
+		 {
+		 "enchantmentKey": "minecraft:sweeping",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:thorns",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:vanishing_curse",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "origins:water_protection",
+		 "enchantmentLevel": 4
+		 }
+		 ]
+      },
+      "request": {
+        "itemKey": "numismatics:sprocket",
+        "amount": 27,
+        "priceModifier": 0
+      },
+      "additionalRequest": {
+        "itemKey": "minecraft:book",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 10,
+      "maxUses": 12,
+      "priceMultiplier": 0.2,
+      "demand": 1,
+      "tradeLevel": 3,
+      "UTID": "minecraft:librarian_enchanted_book_for_emerald_and_book"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:glass",
+        "amount": 4,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "numismatics:bevel",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 10,
+      "maxUses": 12,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 3,
+      "UTID": "minecraft:librarian_glass_for_emerald"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:writable_book",
+        "amount": 2,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "numismatics:bevel",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 30,
+      "maxUses": 12,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 4,
+      "UTID": "minecraft:librarian_emerald_for_writable_book"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:enchanted_book",
+        "amount": 1,
+        "priceModifier": 0,
+         "semiRandomEnchantments": 
+		 [
+		 {
+		 "enchantmentKey": "create:capacity",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "create:potato_recovery",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "farmersdelight:backstabbing",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:aqua_affinity",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:bane_of_arthropods",
+		 "enchantmentLevel": 5
+		 },
+		 {
+		 "enchantmentKey": "minecraft:binding_curse",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:blast_protection",
+		 "enchantmentLevel": 4
+		 },
+		 {
+		 "enchantmentKey": "minecraft:channeling",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:depth_strider",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:feather_falling",
+		 "enchantmentLevel": 4
+		 },
+		 {
+		 "enchantmentKey": "minecraft:fire_aspect",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:fire_protection",
+		 "enchantmentLevel": 4
+		 },
+		 {
+		 "enchantmentKey": "minecraft:flame",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:frost_walker",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:impaling",
+		 "enchantmentLevel": 5
+		 },
+		 {
+		 "enchantmentKey": "minecraft:infinity",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "minecraft:knockback",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:loyalty",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:luck_of_the_sea",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:lure",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:piercing",
+		 "enchantmentLevel": 4
+		 },
+		 {
+		 "enchantmentKey": "minecraft:power",
+		 "enchantmentLevel": 5
+		 },
+		 {
+		 "enchantmentKey": "minecraft:projectile_protection",
+		 "enchantmentLevel": 4
+		 },
+		 {
+		 "enchantmentKey": "minecraft:protection",
+		 "enchantmentLevel": 4
+		 },
+		 {
+		 "enchantmentKey": "minecraft:punch",
+		 "enchantmentLevel": 2
+		 },
+		 {
+		 "enchantmentKey": "minecraft:quick_charge",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:respiration",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:riptide",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:sharpness",
+		 "enchantmentLevel": 5
+		 },
+		 {
+		 "enchantmentKey": "minecraft:smite",
+		 "enchantmentLevel": 5
+		 },
+		 {
+		 "enchantmentKey": "minecraft:sweeping",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:thorns",
+		 "enchantmentLevel": 3
+		 },
+		 {
+		 "enchantmentKey": "minecraft:vanishing_curse",
+		 "enchantmentLevel": 1
+		 },
+		 {
+		 "enchantmentKey": "origins:water_protection",
+		 "enchantmentLevel": 4
+		 }
+		 ]
+      },
+      "request": {
+        "itemKey": "numismatics:sprocket",
+        "amount": 32,
+        "priceModifier": 0
+      },
+      "additionalRequest": {
+        "itemKey": "minecraft:book",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "tradeExp": 15,
+      "maxUses": 12,
+      "priceMultiplier": 0.2,
+      "demand": 0,
+      "tradeLevel": 4,
+      "UTID": "minecraft:librarian_enchanted_book_for_emerald_and_book"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:clock",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "numismatics:bevel",
+        "amount": 5,
+        "priceModifier": 0
+      },
+      "tradeExp": 15,
+      "maxUses": 12,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 4,
+      "UTID": "minecraft:librarian_clock_for_emerald"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:compass",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "numismatics:bevel",
+        "amount": 4,
+        "priceModifier": 0
+      },
+      "tradeExp": 15,
+      "maxUses": 12,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 4,
+      "UTID": "minecraft:librarian_compass_for_emerald"
+    },
+    {
+      "offer": {
+        "itemKey": "minecraft:name_tag",
+        "amount": 1,
+        "priceModifier": 0
+      },
+      "request": {
+        "itemKey": "numismatics:bevel",
+        "amount": 20,
+        "priceModifier": 0
+      },
+      "tradeExp": 30,
+      "maxUses": 12,
+      "priceMultiplier": 0.05,
+      "demand": 0,
+      "tradeLevel": 5,
+      "UTID": "minecraft:librarian_name_tag_for_emerald"
+    }
+  ]
+}

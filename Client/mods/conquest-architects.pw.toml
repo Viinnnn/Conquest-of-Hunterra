@@ -1,0 +1,13 @@
+name = "Conquest:Architects"
+filename = "ConquestArchitects-1.0.2-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4f466d6f62358275342f10ff83e2292c1b6ce632"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 6427121
+project-id = 1164105

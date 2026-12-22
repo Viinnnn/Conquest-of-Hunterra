@@ -1,0 +1,24 @@
+{
+    "jump_egg": {
+        "link_chance": 0.45, // chance to link gem to item
+        "break_chance": 0.0, // chance to break whole item on link fail
+        "unlink_chance": 0.5, // chance to unlink gem
+        "attributes": [
+            {
+                "type": "porting_lib:entity_gravity",
+                "modifier": {
+                    "operation": "ADDITION",
+                    "amount": -0.05
+                }
+            },
+            {
+                "type": "generic.armor",
+                "modifier": {
+                    "operation": "ADDITION",
+                    "amount": -4
+                }
+            }
+        ],
+        "tag": "c:boots"
+    }
+}

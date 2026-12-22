@@ -1,0 +1,13 @@
+name = "NutritionZ"
+filename = "nutritionz-1.0.11.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3708a1ff67d8852599a33975c7d9d7376cdaec9a"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5805850
+project-id = 956695

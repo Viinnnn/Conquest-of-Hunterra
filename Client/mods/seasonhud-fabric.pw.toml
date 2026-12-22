@@ -1,0 +1,13 @@
+name = "SeasonHud (Fabric)"
+filename = "seasonhud-fabric-1.20.1-1.13.14.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "3a6baefae7acdfb5abfb9cf05be322eacdce8577"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7148859
+project-id = 848022

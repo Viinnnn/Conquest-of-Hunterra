@@ -1,0 +1,13 @@
+name = "Conquest:Hearthfire"
+filename = "Hearthfire-1.0.4-1.20.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "a8db928f06d247dace2d842158d79358c96a417d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 7242498
+project-id = 995439

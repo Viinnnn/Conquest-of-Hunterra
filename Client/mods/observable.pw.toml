@@ -1,0 +1,13 @@
+name = "Observable"
+filename = "observable-4.4.2.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "725d6ae05f78b2007a4dfa52c238efa5ea52548b"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 5643033
+project-id = 509575

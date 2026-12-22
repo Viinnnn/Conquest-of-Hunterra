@@ -1,0 +1,3756 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/LootCrates.json5"
+hash = "ed18713b70047046f3223eea342c4b1b7742b790a662c5a4f65f58b1e18996ac"
+
+[[files]]
+file = "config/LootCratesWorldgenSettings.json5"
+hash = "b7f1bf34223ab4bf7f5421b4878299199bebe2eaf9dbacd0fe0f5fa2c2e2bc70"
+
+[[files]]
+file = "config/SeasonHUD-client.toml"
+hash = "30d15835fdbbb5d8bfefb6f29266fcd8491239e7ef281e2d258b62dd122b52d5"
+
+[[files]]
+file = "config/Taterzens/config.json"
+hash = "4609b09c123d8b830b667a519aa31d7de5d97f2e0b087f7a72a92bc2b9fda8b7"
+
+[[files]]
+file = "config/accessories.json5"
+hash = "d459b76d2a92b8770584a407f8bfc6570cc17923e95c32e23d083fe14505e60d"
+
+[[files]]
+file = "config/advancementplaques-common.toml"
+hash = "953a6e4b7be4d48724e5f5b88a394a49975c6f99590392b50a98ea64f59ffbcc"
+
+[[files]]
+file = "config/animatica.properties"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/axiom/axiom.hocon"
+hash = "0e31d932dd8d7e95c25370c113f56543d565a7ae9165db1ecbc344749909a3e3"
+
+[[files]]
+file = "config/axiom/imgui.ini"
+hash = "6e0df464fc094392e22cd3c9898eaa9a0a0508a54fdcc9fff8c640d107e94caa"
+
+[[files]]
+file = "config/balm-common.out.toml"
+hash = "841ce9146cb41f15c3db2641cfa692d5ca5bf2330cd133fd4ce4afbe3515140f"
+
+[[files]]
+file = "config/balm-common.toml"
+hash = "33606d9f309e655d6494dab932a061efe1f1f917a286bfc74b07f1876096464f"
+
+[[files]]
+file = "config/bettercombat/client.json5"
+hash = "e8064b014f9e01c27b63877f98410dd166f79b562aabb0d8fc365aeef2616902"
+
+[[files]]
+file = "config/bettercombat/fallback_compatibility.json"
+hash = "66d47479bcb546c957e261bd6f8c8a2d92f812a01b63ddcd023e54e37e43dd4f"
+
+[[files]]
+file = "config/bettercombat/server.json5"
+hash = "8a3ca0cbeb543de63d478c7aaf065c0244a8b5d4face1c0a0124d1d3a1790c12"
+
+[[files]]
+file = "config/bountiful/bountiful.json"
+hash = "48f1dc04499ffe6202f1c821c67a750589a55103d4e4523760cd32da774b1289"
+
+[[files]]
+file = "config/cardinal-components-api.properties"
+hash = "f7e7f346e0724cf9cfb77f44dec2e7d202ea2507729ec7b95ee6a8f089c82982"
+
+[[files]]
+file = "config/citresewn-defaults.json"
+hash = "0b333b0bf9a0e573fa14f81610a621b488d5277c9e8f8c6a4c81e6a6cb37e482"
+
+[[files]]
+file = "config/citresewn.json"
+hash = "1ea03400477ac2075d61ae58cfc573bc78ce954507d090ab69547de279918656"
+
+[[files]]
+file = "config/combatroll/client.json5"
+hash = "e9714f119c3862a898e53eab1a4ba6220a2194a5bdf0aea86623042d6cbf57e3"
+
+[[files]]
+file = "config/combatroll/enchantments.json"
+hash = "b807ca9ebe5ca5e45c8367b08cb97a08aa73181b66da4ab7c9f92e02200ca01e"
+
+[[files]]
+file = "config/combatroll/hud_config.json"
+hash = "174f9be686eeb112482c3b5f2cc58d1f6060357cf75f1abd730c5f80f3ae9e84"
+
+[[files]]
+file = "config/combatroll/server.json5"
+hash = "6c3ec2b2926b78c73dddf0cfedaf483efb7c3fe8a093f557e560ab280a0683f4"
+
+[[files]]
+file = "config/comforts-server.toml"
+hash = "ae36a6d9f08ebc36f1c979978e8c17d8e3dc003b9f57105c509b810f9485f193"
+
+[[files]]
+file = "config/conquest-client.toml"
+hash = "d5aa02271d59b3afb1db9961cee160630378af61016f5d957fdc6ef7ca51fa95"
+
+[[files]]
+file = "config/continuity.json"
+hash = "00267a602028cbb037dcb0b5f803db31bed284235ca9c1ea189ad4179311a2f4"
+
+[[files]]
+file = "config/copycats-client.toml"
+hash = "9c4e1c84d2cd936b850b7d69ab97e4b617e464551cc3ce44aeb0aaed4eb6c6c5"
+
+[[files]]
+file = "config/copycats-common.toml"
+hash = "b784ffaccc267396d1a8cf4971d1527b94b7554325d55f83d0c70a7ea1982688"
+
+[[files]]
+file = "config/corgilib/announcement_config.json5"
+hash = "37f3bbf0adb04001cfb813938d4ace3c4d8f62021dbffecc562f2c1ebcfae56c"
+
+[[files]]
+file = "config/create-client.toml"
+hash = "4c40ad0501430ae406d0ca7571923b69a92cffd02696919a17ad105d127d45c1"
+
+[[files]]
+file = "config/create-common.toml"
+hash = "2e77b1d93b40ce3f381ad7eb2a9e6d7148de917518be5c2616939a4369c4b140"
+
+[[files]]
+file = "config/create-server.toml"
+hash = "ced94f4c083c668cc3104a6ba4cd97714bd25a147d030f4c9e02dbb5a13f6701"
+
+[[files]]
+file = "config/create-train-perspective.json"
+hash = "178fcadd12160bff1c12ee8327385983adc34e902b29c22848dcb60fbebab16f"
+
+[[files]]
+file = "config/createaddition-common.toml"
+hash = "240ae8e1f49bec15856a8a104686230f19538b56c2ac9ba861c529a9f01c0066"
+
+[[files]]
+file = "config/cull-less-leaves.json"
+hash = "b9f0f1775875c900b6b265212b8ea3d194009e75533dfab2a37fc3cea7f4e829"
+
+[[files]]
+file = "config/cupboard.json"
+hash = "42bbabc1f3eacb0e7ac159aeb9fa8ca5b72a3bdc1de008ee8e65a632b23d8fe0"
+
+[[files]]
+file = "config/custom trades/armorer.json"
+hash = "e25ef96fe64ce09a204aef4df6d6693e0ba8266544253be64fd19743a6e4e6d7"
+
+[[files]]
+file = "config/custom trades/butcher.json"
+hash = "9355f7543628831828ff5145cee65273146764c69c925585f872be979d554dc8"
+
+[[files]]
+file = "config/custom trades/cartographer.json"
+hash = "5677358b5250c89796c8fa19dd9a0d934d0efece5bb503e11cfcd10c329ac92f"
+
+[[files]]
+file = "config/custom trades/cleric.json"
+hash = "5ae6d4b1deadb15257588bf7dc6d64e38cfe24f548f651749c1d780b7125d903"
+
+[[files]]
+file = "config/custom trades/farmer.json"
+hash = "cfcee1a4f150915c53c748fad358b54121a6ee75436d18074ba7ba7777092162"
+
+[[files]]
+file = "config/custom trades/fisherman.json"
+hash = "37fbb67044179f83502130f5e6629d96b4184035d183728723524da494628be3"
+
+[[files]]
+file = "config/custom trades/fletcher.json"
+hash = "8b8eeaf7cfbbf45fd3be04b37545a0485c7197c39202941ea4584e06d06f7f45"
+
+[[files]]
+file = "config/custom trades/leatherworker.json"
+hash = "470e004559f066ef607f9db41b67f772b4bd9bc913838845def77ca17856dfc8"
+
+[[files]]
+file = "config/custom trades/librarian.json"
+hash = "bee7daa7e74a146a8f49f18aa48047ab63485ee383e8f124bba4a44b6a67108d"
+
+[[files]]
+file = "config/custom trades/mason.json"
+hash = "825e8cc7d838d8ef8ca55ecf3b0688d8cb506df830082ffdee34ac80c6490d6e"
+
+[[files]]
+file = "config/custom trades/shepherd.json"
+hash = "ac284021f3bf891191c2c5787d1b65202c816d86e2ec2166cc37445b112c34dc"
+
+[[files]]
+file = "config/custom trades/toolsmith.json"
+hash = "2bb2411c7d92266b33891ad5d0674330069b950705806aabc01d264b963eb424"
+
+[[files]]
+file = "config/custom trades/wanderer/wanderer.json"
+hash = "59e0875ea8924d6cbfef471d512b9365778e803ae785e47a50c5432fb95c5281"
+
+[[files]]
+file = "config/custom trades/weaponsmith.json"
+hash = "3a218a14b21c2611c6e9a5dbc519d5e16bb5ab0244d856b679b4719b91f56ee1"
+
+[[files]]
+file = "config/cvtGlobal.json"
+hash = "9946c35e38400591b6e9dacfc419f083e7bf43a730e1db554fa88ca9e17e8314"
+
+[[files]]
+file = "config/deathlog.json5"
+hash = "91dd913b34ee1fdfc426bb48ed5fa3f38265d0b471d50252916c2a79b00ab289"
+
+[[files]]
+file = "config/dungeonz.json5"
+hash = "6ab2cbe3d47549afcd3a0d697e237929545bd96824573fa602773d749c47c4a3"
+
+[[files]]
+file = "config/emi.css"
+hash = "c786f704eb7c0e147d187863f36133a2544cfe10ba9b2d26678a72ad6a45d694"
+
+[[files]]
+file = "config/emotecraft.json"
+hash = "ec6b752b55fef4cdaf5905919ae5ddd1a80ddb32ea9c41bcff84e3c849070bb2"
+
+[[files]]
+file = "config/emotecraft_emote_map.json"
+hash = "0ce5a209870e0673c14f68d4581de2cefc67a3c37aa7071c943b711a69835775"
+
+[[files]]
+file = "config/entity_model_features.json"
+hash = "350b959543b31f60b16f9990c8846ca9c98e3806f24f1e0eb90d4369b691a1a9"
+
+[[files]]
+file = "config/entity_texture_features.json"
+hash = "0554c0e7816266477c65c18d2ada9fdddf1c6750787efd329056223ca4a073b2"
+
+[[files]]
+file = "config/entityculling.json"
+hash = "da3ceeb2e4b7e7f2d26de8bd6276f673702174378a7729187ef4491a7bbd3aee"
+
+[[files]]
+file = "config/epicknights/armor.json5"
+hash = "d70c9837f1be723beac0c5d941ecf06fa2c80a43623eaa1d16092fd06bc813d7"
+
+[[files]]
+file = "config/epicknights/general.json5"
+hash = "d3dec561a9b4985cb6407bc18bc1d8507e5bd7e6e916de32a0bdae0e8b2998ba"
+
+[[files]]
+file = "config/epicknights/mobs_equipment.json5"
+hash = "35bf1bc34160e9a890814f08e0e9a69c3d7e21bf6991ace6548ef759e4cd8524"
+
+[[files]]
+file = "config/epicknights/shields.json5"
+hash = "0813a37c333b5eeee253735f382e0a957d0349f6969b864202d0b995f7624a7a"
+
+[[files]]
+file = "config/epicknights/weapons.json5"
+hash = "380813f87164bc9a4199ef39012af19d6a7fc9cde6c10a4813439e77ea2d4a7d"
+
+[[files]]
+file = "config/epicknightsaddon/armors.json5"
+hash = "dad9b6f08b3d566b318ffe6d981507c8fad5d357418c5972cb6696844dc55c64"
+
+[[files]]
+file = "config/epicknightsaddon/weapons.json5"
+hash = "a2e4bffa230b147400c3eb17d91746008d89b4f9de98d85538d0212015148298"
+
+[[files]]
+file = "config/equipmentcompare-common.toml"
+hash = "e5b4693a42208aa3c0edb5df24228b40c1c6a27eaf5446273e67e8ef70341c8a"
+
+[[files]]
+file = "config/etf_warnings.json"
+hash = "a5ba22e63061c1fb67f0f895f17681351eaeccc225faef966c29ee630593275e"
+
+[[files]]
+file = "config/exlinecopperequipmentconfig.properties"
+hash = "3957c291bcfd7f6daa676ed48a2facfc6331a29fb9338bbb8d542b4a837ff92e"
+
+[[files]]
+file = "config/fabric/indigo-renderer.properties"
+hash = "84b7349f2cefaa63cd93a4e6ad844efbfbc757486734c4a29b1130a094020e50"
+
+[[files]]
+file = "config/fabric_loader_dependencies.json"
+hash = "c349b3a9114367ebe2d412a7248c15e9b5128f596af827abef7565b6ae7620be"
+
+[[files]]
+file = "config/fabricskyboxes-config.json"
+hash = "582b93ab2b24e82e6d904f7030d95269d7b0326495d19017b63d58ebea2ac15b"
+
+[[files]]
+file = "config/fancymenu/custom_gui_screens.txt"
+hash = "ff492043eaf454c46e949d5eef32ece90cc5a19feb50a161dd29a43b5732c880"
+
+[[files]]
+file = "config/fancymenu/customizablemenus.txt"
+hash = "6f839fad9a09709e9c2d1b269218da6a515ea31495575de5bdbc901147740327"
+
+[[files]]
+file = "config/fancymenu/customization/coh.txt"
+hash = "72b3ff0ac374efbf0d335181edd2e762790f99f33493ad35475bf6b612bd416c"
+
+[[files]]
+file = "config/fancymenu/layout_editor/widgets/element_layer_control.lewidget"
+hash = "051d700ea7ff1bd626063d60f9a9cd65a0af1fed5903706d1e70fce20bcb2495"
+
+[[files]]
+file = "config/fancymenu/legacy_checklist.txt"
+hash = "9a25d3dc708e43eabafce5479a13c02dae15bc7f673afb2745b8b2ba48a97dc0"
+
+[[files]]
+file = "config/fancymenu/locals/de_de.local"
+hash = "13485f1d678322a328e798c34f1ff9f7f9c690464d1050e2e7c1ea02b0f49b61"
+
+[[files]]
+file = "config/fancymenu/locals/en_us.local"
+hash = "b0d171d4b61ec85b02e1f1e30a1cdc299ce5f5236dbad01689606923d99ca4cb"
+
+[[files]]
+file = "config/fancymenu/locals/pl_pl.local"
+hash = "66d4e9b270d4d92bffd85b13255def475d3ff6c865965deaa700be2ed1b08bc0"
+
+[[files]]
+file = "config/fancymenu/locals/pt_br.local"
+hash = "0b19fc1d8bd8c86435eb39886116aceb3b4554fa749561fc87be2df0157a134c"
+
+[[files]]
+file = "config/fancymenu/locals/ru_ru.local"
+hash = "2120cd2e1de7d8ec9ee8d18f24db70645e92042ba55ffbbc68403ecdc8a50fce"
+
+[[files]]
+file = "config/fancymenu/locals/uk_ua.local"
+hash = "c9a592ff8445f3d8d6a87a59df27e72a67b71afcf0fc03dad27a5ded2f94a780"
+
+[[files]]
+file = "config/fancymenu/locals/zh_cn.local"
+hash = "50cf30919fd2c7b11f6ce246425d657e3b93dfb919a0b6fe4730dc5d9fee0d2a"
+
+[[files]]
+file = "config/fancymenu/minecraftwindow/icons/icon16x16.png"
+hash = "9cc3be360bb27598cd3f68f609729546d2d00f49389f0374402e571971460884"
+
+[[files]]
+file = "config/fancymenu/minecraftwindow/icons/icon32x32.png"
+hash = "b94ca60025bb987e892b26daed23f597631a04e3aacab067b17da4fd00fd158b"
+
+[[files]]
+file = "config/fancymenu/options.txt"
+hash = "f587a6032eb66f758431158dc6bd54540bebb920ea65ac85996d06385b4740aa"
+
+[[files]]
+file = "config/fancymenu/slideshows/ardacraft/images/1.jpg"
+hash = "3475eb90cdcf45352de1247aa52867229a6d572da3b8944634ecfd99e8c53c30"
+
+[[files]]
+file = "config/fancymenu/slideshows/ardacraft/images/10.jpg"
+hash = "f119972308fb92075e01d2141f79ac7355440d35202da22c07684f76462e4380"
+
+[[files]]
+file = "config/fancymenu/slideshows/ardacraft/images/11.jpg"
+hash = "31c98f014cf640305af483533ae57a5aa68a47ca037b43b86ba11df3fd20d923"
+
+[[files]]
+file = "config/fancymenu/slideshows/ardacraft/images/12.jpg"
+hash = "3aa72af6ef0b2ae0d1ad426d5121b4b44d58f5eb223db1708339ede6848ace55"
+
+[[files]]
+file = "config/fancymenu/slideshows/ardacraft/images/2.jpg"
+hash = "51643998bbb9034cb53c32f53d90cd2eb2b9be54e64b221d02e2c9ddea60d29d"
+
+[[files]]
+file = "config/fancymenu/slideshows/ardacraft/images/3.jpg"
+hash = "135c3b9f4694d1a1802e7dd936e8f84fc3176fc72faf272f66cb1be28683c17b"
+
+[[files]]
+file = "config/fancymenu/slideshows/ardacraft/images/4.jpg"
+hash = "2234c0e47035f2c0cb3870765d1470ed30bafb980e77d264b2f1667301663b84"
+
+[[files]]
+file = "config/fancymenu/slideshows/ardacraft/images/5.jpg"
+hash = "13e632a3dd9c09e0f2c3b6b8c65ec55db9f7644f304b3124488c0ee15973bce7"
+
+[[files]]
+file = "config/fancymenu/slideshows/ardacraft/images/6.jpg"
+hash = "9de579ce63773e770fd3ebcbf65193814e3a3f660fc89f0f96d467defd7cf8a6"
+
+[[files]]
+file = "config/fancymenu/slideshows/ardacraft/images/7.jpg"
+hash = "497c3c6185fdb704f29203e326d669be6586e3e0dcc19759f048438cb75e9998"
+
+[[files]]
+file = "config/fancymenu/slideshows/ardacraft/images/8.jpg"
+hash = "38a25b9e0fea9b67d33235083459802e5e04d8b794cfd1e835dd1ba541262d2c"
+
+[[files]]
+file = "config/fancymenu/slideshows/ardacraft/images/9.jpg"
+hash = "4ce10454b072025cc9a8e8453b3bf464bf9587c21fed2b6ba261f99831b0a227"
+
+[[files]]
+file = "config/fancymenu/slideshows/ardacraft/properties.txt"
+hash = "3885259eec1d76ef20110786086aade3868a7ac0ef2df8a0be17a571314d26fa"
+
+[[files]]
+file = "config/fancymenu/ui_themes/dark.json"
+hash = "43ac9bee88f1a4c9b66fee0d4b6fcec14a52feab46bf803928aabed96f510cc9"
+
+[[files]]
+file = "config/fancymenu/ui_themes/light.json"
+hash = "6954379d658fdf496f162792a3244f0f08635858ed4b0553a718a7ef63b8a620"
+
+[[files]]
+file = "config/fancymenu/user_variables.db"
+hash = "3d7d4cda73d6bde134a568ccbe4e8d2e7fbe701570012b71fa45acdb2258c823"
+
+[[files]]
+file = "config/farmersdelight-client.toml"
+hash = "0aef81f57e2afd3906cf175407fa0725c3186eae76f0708a87454eaa57c9d72c"
+
+[[files]]
+file = "config/farmersdelight-common.toml"
+hash = "747831fd6506f4c06ee5d4d058f8b2b087fe96f1bd4eac9fd3944f91f3feb3d8"
+
+[[files]]
+file = "config/farmersdelight.json"
+hash = "050ba20fca66274c6f8d408a07da0c91a9b30f54a0023639ebcb21bda5c0aa5f"
+
+[[files]]
+file = "config/fastload.properties"
+hash = "d9afaf886451ab6b79c7c60f04ffe8cc1b593e546c8e83230ad86541aab29a9e"
+
+[[files]]
+file = "config/ferritecore.mixin.properties"
+hash = "a2091a291309db8920c8a80e913ed31c24c29687d8cd25ac18076ad85a90ddb8"
+
+[[files]]
+file = "config/flywheel.json"
+hash = "8d5385ce9f9af3458c877db2ee7bf73230202c24870dece6b7e97e344fb8dfc1"
+
+[[files]]
+file = "config/forgeconfigapiport.toml"
+hash = "300b866a6251887cbd30b18438e123b2fa524315edbf8e2996a01acb4ecac91e"
+
+[[files]]
+file = "config/freecam.json5"
+hash = "a2b1625a28435585864150c3686c03cefa8f1957d97051705963237c02bfa336"
+
+[[files]]
+file = "config/getoffmylawn.json"
+hash = "d7ab16366ab2cd1b1f3311535619fddd1a4f57d3d8475de748f6fc998d8ad7b8"
+
+[[files]]
+file = "config/gravestones.json"
+hash = "cde7a4bd711314459d4420812a212d7343a6ac5b69b540384b5ec97a62c60e68"
+
+[[files]]
+file = "config/harvest_with_ease-common.toml"
+hash = "ec9da51dae293e83623767d632903609682d31c67f1b0bf64fd7ecc89d7db02b"
+
+[[files]]
+file = "config/immediatelyfast.json"
+hash = "f2b7f219198f0a911d04b09f545f2c1256e8d114951443924878dc10963e16aa"
+
+[[files]]
+file = "config/immersive_melodies.json"
+hash = "30b862fbfd597b102f70954fc7175c1f83da304bccf5788cf78e26fd4c955e1e"
+
+[[files]]
+file = "config/indium-renderer.properties"
+hash = "60fabf9d14f515595c008f2cb62cdc4d459999c1ec0de5069955a1917ed4450e"
+
+[[files]]
+file = "config/iris.properties"
+hash = "0344b32ec0690459eafb42733ce3b1b95211d66498d06572c3c539fcac77c743"
+
+[[files]]
+file = "config/jade/hide-blocks.json"
+hash = "6f6658b4a600c154e8bceb74fbfd887c9cb159ae389b1c87d29bd90f21ce5b0a"
+
+[[files]]
+file = "config/jade/hide-entities.json"
+hash = "38975f3f3c25a40c905172a9ccde5489946048173d6173967f37aadcf602455a"
+
+[[files]]
+file = "config/jade/jade.json"
+hash = "bbe93e8d1c6f3ae3863ab29ed76b7132b3aebd26af91ff679789b957662ee23f"
+
+[[files]]
+file = "config/jade/plugins.json"
+hash = "2ab9a561360ceec5062ad3bb99db62ff3aed9bf198f560872f314cd8624a2ea7"
+
+[[files]]
+file = "config/jade/sort-order.json"
+hash = "685b55cdce90e56fdd1169ea3c1175d69f4a4c207a99281e8f3a026ce14e64fa"
+
+[[files]]
+file = "config/jade/usernamecache.json"
+hash = "cdeedc2f4bd7bdbac6812bd702764982a29bc03668bdbd01db9c001525befdcc"
+
+[[files]]
+file = "config/jei/blacklist.cfg"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/jei/ingredient-list-mod-sort-order.ini"
+hash = "3bc03574af1c96af8273045c4086a4c4d7b0afd3aec99b7cec1019953d416c93"
+
+[[files]]
+file = "config/jei/ingredient-list-type-sort-order.ini"
+hash = "5064fb08f3a4af3321de4746ac60fe83ac464732b684a38c68d97ad2c4bce440"
+
+[[files]]
+file = "config/jei/jei-client.ini"
+hash = "30503916553a0a302f433abd1c99a54303312cf426b7a6b49d0dff0461c82aba"
+
+[[files]]
+file = "config/jei/jei-colors.ini"
+hash = "5f37aacd70460fdc2631ff45e98e8a2ce4e52d3e9a50917edf40eeed1236952e"
+
+[[files]]
+file = "config/jei/jei-debug.ini"
+hash = "ee9bb0f0f8465629951fe9a532f3ebe3327671a12d4cc6395860d7f7494b970b"
+
+[[files]]
+file = "config/jei/jei-mod-id-format.ini"
+hash = "326b4f9b813ca8183bfaeee184cf7248c7a75c4d85b59322e349c0e964c253f3"
+
+[[files]]
+file = "config/jei/recipe-category-sort-order.ini"
+hash = "c5b2e259b9638a39813840548530750999a1d808b65b1aaf32f7e32ab0a6040c"
+
+[[files]]
+file = "config/jei/world/local/New_World/bookmarks.ini"
+hash = "69268109fa4615b0edb9dac883d8542003e16f81e973c89470a7165016308d51"
+
+[[files]]
+file = "config/jei/world/local/castle_concept/bookmarks.ini"
+hash = "dd1b7491d4cf59d6b99c2dc98ac9074d60616e04312fb3e0e4f4d0b28b3361b9"
+
+[[files]]
+file = "config/jei/world/server/mc_hunterra_ca_5bc08ca5/bookmarks.ini"
+hash = "3b7a3f3dc48d6cca154aca2f7ef795abad56837b3a8288586506551a9b558f75"
+
+[[files]]
+file = "config/jobsaddon.json5"
+hash = "ec8e3febc8d3c4880d6a91537ebfe15e29ec0d91cd26296032c2aff50b077c87"
+
+[[files]]
+file = "config/kiwi-client.yaml"
+hash = "7c7638d7e5db3076b78d3258fcb2dea7e25bb78b0308f43a8fa9ccc5f8ec4001"
+
+[[files]]
+file = "config/kiwi-common.yaml"
+hash = "1488107dd37c8f05131e65c5ad9adda7b674b08a8c0d639752d53b7926db2282"
+
+[[files]]
+file = "config/konkrete/locals/de_de.local"
+hash = "79a34cfd15c2d9c06498dc221be79279507d9b57666cd44f8d2c2cf95d3582ef"
+
+[[files]]
+file = "config/konkrete/locals/en_us.local"
+hash = "fdf1864fd049b3f1b9af1f8db6c5125a627be7d06a451c778da3329843d3c39a"
+
+[[files]]
+file = "config/konkrete/locals/pl_pl.local"
+hash = "d38a7776e362e4de6082078d803c1c9358d9d40526edfe4bdfd29c552aef76d8"
+
+[[files]]
+file = "config/konkrete/locals/pt_br.local"
+hash = "dca55a2792451b31424cd5c24037141ec57cdca51955d062dd908fa9ca6a3e9c"
+
+[[files]]
+file = "config/lambdynlights.toml"
+hash = "f4099aac100ce8952d84d1f6c48900e55653e9a7586684680e459ab5dae6f3b3"
+
+[[files]]
+file = "config/levelz.json5"
+hash = "d7af716a7a34b3cf28fb612221138cb8dad2215507d5a1a11b893b8fef4c08b5"
+
+[[files]]
+file = "config/libz.json5"
+hash = "ff49be40555a0fdb1d2dc0d27fbd3cf3701171f9a0074313619b681b37866783"
+
+[[files]]
+file = "config/lithium.properties"
+hash = "76765e8e5ff8e927d80beb0739aababcf36e7babfd94262f2afece256cc5cd2e"
+
+[[files]]
+file = "config/midnightlib.json"
+hash = "b14c45c6447f9ee5474d70784a2ef96731abbeca1e92485b7599e76e9dce1444"
+
+[[files]]
+file = "config/missions/config.json"
+hash = "743d2d1dd4e039841ff99566a5753770cb6cb7ec8764c4486d2966a07059889d"
+
+[[files]]
+file = "config/missions/currency.json"
+hash = "5738e44b49492bdac8409e0026501c9a73aa299f97aa8d94d6fddfd6029af9ea"
+
+[[files]]
+file = "config/missions/mission_data.nbt"
+hash = "b16682cb561f6549e0ac5e3fe4623f5ca61d4eb0c9e43cf13808e4d2c77ed884"
+
+[[files]]
+file = "config/missions/missions.json"
+hash = "d1936e3a394b9a3489572a4ae16be850b6f2a48493e78541dcd802c72a1b4b54"
+
+[[files]]
+file = "config/modernfix-mixins.properties"
+hash = "8dd0cc6ac6413ffe430a225d79f43b233c210ae37d3ba5e2718d4bbff8d2b357"
+
+[[files]]
+file = "config/modmenu.json"
+hash = "748cb550ed31f0d7f2a8faf26cd0c659826ae10cfabc4a89eee7d32eed98f157"
+
+[[files]]
+file = "config/musketmod.txt"
+hash = "6ebd95aa05650eb9f2575d548a07467158f0ee0981d113b1343184f75b7a3989"
+
+[[files]]
+file = "config/naturalist.json"
+hash = "e9f6869338817e6e38c92a5cc6f895e1c56b69cf01b058eb1d75cc586dcde8f6"
+
+[[files]]
+file = "config/necronomicon.json5"
+hash = "f97fc5ae7dd7d312e86ecddf2e4491fee3e3a16b7a26cbb3aa078fdd3255c4df"
+
+[[files]]
+file = "config/niftycarts-client.toml"
+hash = "d7ae6cca52e1b7bbed98b88dac7d729321e3ee1ffd302d31b00117d2708fa35d"
+
+[[files]]
+file = "config/niftycarts-common-1.toml.bak"
+hash = "3781a689155fd0be8615e6881b0404d99cf302ef20022e22aad2c8a23d007728"
+
+[[files]]
+file = "config/niftycarts-common.toml"
+hash = "4da0fe3d50d27177fe735c3d81eead16116c123080110297c634dea7ccf8d747"
+
+[[files]]
+file = "config/nutritionz.json5"
+hash = "d5a04329fc14584eac720ed62f798de744220a9d7eb0f9de2cfb6dc9806cdbc9"
+
+[[files]]
+file = "config/observable.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+
+[[files]]
+file = "config/origins_server.json"
+hash = "806b428d673a319afa532d6c11c1249980c01abb8101a6f3373fc5d2108afb94"
+
+[[files]]
+file = "config/pal.properties"
+hash = "a17416613886d86cc9478df72d26f7ace96bd1778145a82fc36ce7c6dd6932cc"
+
+[[files]]
+file = "config/paxi/datapack_load_order.json"
+hash = "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293"
+
+[[files]]
+file = "config/paxi/datapacks/COH3Datapack15.zip"
+hash = "856a3b0f7ddd4df7e0fb19749ba65b24490bbe1e5b47eadfba9d951d23c92f0c"
+
+[[files]]
+file = "config/paxi/datapacks/Disable SeasonHUD Slot 1.1.1.zip"
+hash = "b37349feadd835d616916b542728e74c4ecac208e613771ef099446a4b12466a"
+
+[[files]]
+file = "config/paxi/datapacks/arboria_saplings_v1.1.1.zip"
+hash = "f8a11d6fed484d02be6d82af1a32166df94a13a85b3647bb1f57b4c639fafa09"
+
+[[files]]
+file = "config/paxi/datapacks/arboria_v1.1.2.zip"
+hash = "6a33c96c437df88f75c57a85d7224029d556eaa1599dec4a576dd9cce320fdda"
+
+[[files]]
+file = "config/paxi/datapacks/recipepatch14.zip"
+hash = "511d7fd5bbf0c011c96a31edec649605f3b7918f8e4774f5464b0c4fb72e1b5e"
+
+[[files]]
+file = "config/paxi/resourcepack_load_order.json"
+hash = "d0aaf3172f34275479f0669aa5b0a94b85788ae638f3062b948ec49d31c38293"
+
+[[files]]
+file = "config/paxi/resourcepacks/Afixpack.zip"
+hash = "e18454f91079122ca919f7fa3fe380378154d8f14ef8a7c325638de8619e8f45"
+
+[[files]]
+file = "config/paxi/resourcepacks/COHRP-V22.zip"
+hash = "4105a923e183aab70e97591500fad10cbae20cf5d9a286f271316ddf8a56d66e"
+
+[[files]]
+file = "config/paxi/resourcepacks/CRRP-2.0.3+1.20.1.zip"
+hash = "d1aac0f31ce0d48f4290163190145c2a4fcfbee7ab7c2739ed31aca8c926073c"
+
+[[files]]
+file = "config/paxi/resourcepacks/Conquest Awakening 1.20-0.14.zip"
+hash = "cb64d19249abc4057f0bb9e3883a11223f0ff1d13c69f37087fbd1394e752ac1"
+
+[[files]]
+file = "config/paxi/resourcepacks/Conquest NiftyCarts 1.20-0.1.2.zip"
+hash = "00f8faf4fcf38b767fa5cf40c120fe7e08162dd43d52e0c25d3cc8d5127f441f"
+
+[[files]]
+file = "config/paxi/resourcepacks/Conquest Small Ships 1.20-0.3.1.zip"
+hash = "93ab80f50bcf8c012f210514c21350d6e6b17b5d959fac3bb57605ca0cc4d646"
+
+[[files]]
+file = "config/paxi/resourcepacks/S&CRP 1.20-1.1.1.zip"
+hash = "7b23660fad32b0ee4bf5e8225300bd30dfe4dd0adf5968011dce5fc3befa9dbd"
+
+[[files]]
+file = "config/pehkui/config.json"
+hash = "03566f5b722d000ee785cccf8a55651c75c7bc00fea16d2538899578188ebb32"
+
+[[files]]
+file = "config/pirates/config.acfg"
+hash = "9691e1796f9c42ac825058cd18a3a4a7eead5d764da789a65882bb61b26ecabf"
+
+[[files]]
+file = "config/polymer/client.json"
+hash = "3825827c0ee37a298343a1975e66daeb0291d541124526d254bb4a544824daa2"
+
+[[files]]
+file = "config/polymer/common.json"
+hash = "310dee45deffb1f13169492bf25cee00503e91403daa8cffa653939feb76cc03"
+
+[[files]]
+file = "config/polymer/networking.json"
+hash = "2057a3b3b89214439199107df8a7fde5b76994d606af8f17c5872f8627f01bce"
+
+[[files]]
+file = "config/polymer/server.json"
+hash = "7c9836cd8ee74f2a3e91a5d9fe2ab95716bfb6713fbde3f60ee5248c84fc3c26"
+
+[[files]]
+file = "config/ponder-client.toml"
+hash = "d28ba1c85ad38422155ce4aaddc9d29d9a666173f5eecfef870a866d0cac5ec2"
+
+[[files]]
+file = "config/power_config.json5"
+hash = "836f4811e9eeea7340e88e1ac3bf84f7e970374e5f1b0ad4c71cfd23d9a5825c"
+
+[[files]]
+file = "config/presencefootsteps/updater.json"
+hash = "1e7c61df09c105e1eeca8cf3dcbdfeb976700e9904bcb3983fc7791adb7fad2e"
+
+[[files]]
+file = "config/presencefootsteps/userconfig.json"
+hash = "8cf6192eda81b3a27737440cfdedc05c40a8c1b552583114c1aa6fb2673ca907"
+
+[[files]]
+file = "config/railways-client.toml"
+hash = "a3134b27c5cca3f205cf783a2ab74e9c139af8e10102a24612954657a765d230"
+
+[[files]]
+file = "config/railways-common.toml"
+hash = "cb0af90a705f48886a1c4ec970dfeb70e91d6961f561b5f1d5a31f5e0cc1edd5"
+
+[[files]]
+file = "config/railways-server.toml"
+hash = "2b6aab81e99bfb8dd4dab5c846f874ce201841fd4800b39ec64f70fca6bcd787"
+
+[[files]]
+file = "config/reterraforged/exports/huntratest1.zip"
+hash = "3d43dcef009be66b049ad53705c5aa941a8b698b26b3142954e0e7d585449a12"
+
+[[files]]
+file = "config/reterraforged/exports/huntratest2.zip"
+hash = "87f6c29f423bd6a8ad72899ab8e9620a74816367ac3d5926fdf04e6869967096"
+
+[[files]]
+file = "config/reterraforged/exports/huntratest3.zip"
+hash = "ab1ba4b0dc4b0895422fde343ee8ba126952f2a19905e5984b6fb215deea85f6"
+
+[[files]]
+file = "config/reterraforged/exports/huntratest4.zip"
+hash = "c54c89d44716c31045662be10d91367a8a6a4da68bc116237c0100c97ed47590"
+
+[[files]]
+file = "config/reterraforged/presets/Wide Rivers.json"
+hash = "18c396972069d991b77cff75c0ebc45819fbc265971e6b3cb48b7b4f8d09bc4c"
+
+[[files]]
+file = "config/reterraforged/presets/huntratest4.json"
+hash = "3d2806bfd871c8a7b151ce54378c2dc84d6afa97df360adb7369329e8dc8e2d3"
+
+[[files]]
+file = "config/reterraforged/presets/preset.txt"
+hash = "16bf511a5101225f35c85a3e7c38b422fea4c665f766ad175a51a16d4f8dbd30"
+
+[[files]]
+file = "config/ritchiesprojectilelib-server.toml"
+hash = "e3d0ebc53b2ce6bf54296680c6914ae7fcbb7fb014d47f7f36259c49b5afee35"
+
+[[files]]
+file = "config/roughlyenoughitems/collapsible.json5"
+hash = "a59667baa54738c1b294393a9b3652bcf7d392cdb8cba1c08a8006885b18e919"
+
+[[files]]
+file = "config/roughlyenoughitems/config.json5"
+hash = "2e9407d697c57924dff03d7046604c75bfb4f61a3be2da78f2b55984c5046a48"
+
+[[files]]
+file = "config/roughlyenoughitems/favorites.json5"
+hash = "589c13e9ebbb9ae1b868d73be8c4e30323dcb03efacf59d75b9d614f1b069b47"
+
+[[files]]
+file = "config/roughlyenoughitems/hints.json"
+hash = "0a5093d8e5a29eb825888ab504e4eb4ac444cbe21dcb29f97851f0714f1fe02c"
+
+[[files]]
+file = "config/roughlyenoughitems/pinyin.properties"
+hash = "ea914f1dd28068ccc653687a15b08aa94d54efe44e8affdd28c892e828e9184c"
+
+[[files]]
+file = "config/roughlyenoughitems/pinyin_double.properties"
+hash = "3fd1cf13455f9321482445711dd96c78dba2c3d52ee6ab6721669c1cbba0ac07"
+
+[[files]]
+file = "config/rrp.properties"
+hash = "b61ebf4f306e2fc7226937a24fcb908dce7cc4d105ad2c664b6ae904a40f8d83"
+
+[[files]]
+file = "config/scout.css"
+hash = "353b31922de9fabfbbb899cb6686052d004165e020e26e9c2395dd1eaae075bf"
+
+[[files]]
+file = "config/seasonhud-server.toml"
+hash = "1ce23952ae47b4e850621916ad1df58862e4fb7b9617b12af06dc223a017c8d8"
+
+[[files]]
+file = "config/seasons.json"
+hash = "1cd9795ee561194c0e0f9d9c23eab49490e6a56aa38939a21db1eaac6b52ebc5"
+
+[[files]]
+file = "config/shulkerboxtooltip.json5"
+hash = "812e0fd2979a18cc7ef7805c2a88d45d516718b3c0e9c79a6ad84e25d62e577c"
+
+[[files]]
+file = "config/sidebar_buttons.json"
+hash = "d12bcdd59a36b21e0aafaab84c9ef6749d8aeab3e28e814571625a58a5db3a87"
+
+[[files]]
+file = "config/skinlayers.json"
+hash = "6938dedbced0a6bb0ef345264f8df432b6db8b759f6614b32bae655ca72e131d"
+
+[[files]]
+file = "config/smallships-client-1.toml.bak"
+hash = "00d59c0b5189f65e717577a952cd5b4c0bca310a70328a5fbb7abeb880cf9140"
+
+[[files]]
+file = "config/smallships-client-2.toml.bak"
+hash = "00d59c0b5189f65e717577a952cd5b4c0bca310a70328a5fbb7abeb880cf9140"
+
+[[files]]
+file = "config/smallships-client-3.toml.bak"
+hash = "00d59c0b5189f65e717577a952cd5b4c0bca310a70328a5fbb7abeb880cf9140"
+
+[[files]]
+file = "config/smallships-client-4.toml.bak"
+hash = "00d59c0b5189f65e717577a952cd5b4c0bca310a70328a5fbb7abeb880cf9140"
+
+[[files]]
+file = "config/smallships-client-5.toml.bak"
+hash = "00d59c0b5189f65e717577a952cd5b4c0bca310a70328a5fbb7abeb880cf9140"
+
+[[files]]
+file = "config/smallships-client.toml"
+hash = "00d59c0b5189f65e717577a952cd5b4c0bca310a70328a5fbb7abeb880cf9140"
+
+[[files]]
+file = "config/smallships-common-1.toml.bak"
+hash = "8cab6bb9a44ab7eb6626ae0a58883df1e1befac916e2331cb0d16c422fdba6f6"
+
+[[files]]
+file = "config/smallships-common-2.toml.bak"
+hash = "8cab6bb9a44ab7eb6626ae0a58883df1e1befac916e2331cb0d16c422fdba6f6"
+
+[[files]]
+file = "config/smallships-common-3.toml.bak"
+hash = "8cab6bb9a44ab7eb6626ae0a58883df1e1befac916e2331cb0d16c422fdba6f6"
+
+[[files]]
+file = "config/smallships-common-4.toml.bak"
+hash = "8cab6bb9a44ab7eb6626ae0a58883df1e1befac916e2331cb0d16c422fdba6f6"
+
+[[files]]
+file = "config/smallships-common-5.toml.bak"
+hash = "8cab6bb9a44ab7eb6626ae0a58883df1e1befac916e2331cb0d16c422fdba6f6"
+
+[[files]]
+file = "config/smallships-common.toml"
+hash = "cb8f90345fe8e715ad055164d925b8dfae192b10adf5839eb8d235a9d76c46f0"
+
+[[files]]
+file = "config/smitherz.json5"
+hash = "f392ae94f496570291cae500666378f5d4302a2c1912c7e5e21522dfa7529697"
+
+[[files]]
+file = "config/sodium-extra-options.json"
+hash = "64942f2aed798d8d23ffdb31563010308889b9d0646b5d121bbd16d627108924"
+
+[[files]]
+file = "config/sodium-extra.properties"
+hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
+
+[[files]]
+file = "config/sodium-fingerprint.json"
+hash = "db5a1b5650e36d769fbb55301d00b179e5879fe80af2ea97ed0cbd965ae703ec"
+
+[[files]]
+file = "config/sodium-mixins.properties"
+hash = "051558518a6f3350fadb1546346d937e7f78f69834a075bf91b59921f151cc26"
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "6edc2c42f650b3c8c5399708420d8ec4c7b76cd76d778f78e969f80e5383c73f"
+
+[[files]]
+file = "config/sound_physics_remastered/occlusion.properties"
+hash = "ebbac45fbb3ca01487b85ffee9601b213b71896e6606fb297bcb0f3ac9c30ffb"
+
+[[files]]
+file = "config/sound_physics_remastered/reflectivity.properties"
+hash = "e26b00784bb6239988759ed1a64551b9f301dc33c5a855d91e976ee4bf40ac8a"
+
+[[files]]
+file = "config/sound_physics_remastered/sound_rates.properties"
+hash = "d74dcdefef6661760d1f7230a947d3e254ab620c78af4b0016d44a246694474a"
+
+[[files]]
+file = "config/sound_physics_remastered/soundphysics.properties"
+hash = "068ccd6b0985f7ba643fb7ccd6e8149378b4679891a90aa2c787f8ba278330c6"
+
+[[files]]
+file = "config/stoneycore.json5"
+hash = "8553da16705b870a6747b73f629d71a5f90a26ccb05b3be567f3286a956dea26"
+
+[[files]]
+file = "config/taverntokens/taverntokens.properties"
+hash = "2568c77f8045e90884aad78b02b941b3068ab215337c1bf653b904b5973efa82"
+
+[[files]]
+file = "config/tiered.json5"
+hash = "3e7ee5222dbf2d8cf7f84ec634b59d02dbaa25b3c7a696cd0bfb4a0f44f98eac"
+
+[[files]]
+file = "config/treechop-client.toml"
+hash = "0a52ee0d0e49affd3f196a12b9f5d8e8331b12e497ff4260546362fa987704a1"
+
+[[files]]
+file = "config/treechop-common.toml"
+hash = "3a3821b2c7a90e3f222e433ca099158c765bd78c96809a26ba6dbfdfb5f738b1"
+
+[[files]]
+file = "config/valkyrienskies/schemas/vs_client.schema.json"
+hash = "48356047aa354b0e9aca95954700dbf09530fa0e1a147a10d29fc4ca96c353c0"
+
+[[files]]
+file = "config/valkyrienskies/schemas/vs_common.schema.json"
+hash = "6d80484f70f383c02f4c8318d54056767c9a3fe0a22e3fa03ff1f30370a2ce95"
+
+[[files]]
+file = "config/valkyrienskies/schemas/vs_core_server.schema.json"
+hash = "469995a2897fdb65b825f4eb6cd550f35d3ba28c9a796dd91de0a7f8d436fb48"
+
+[[files]]
+file = "config/valkyrienskies/schemas/vs_eureka_client.schema.json"
+hash = "c335d926a3d773484252e6460257f513e58bb62e470fe059a14a69a09b90d5bd"
+
+[[files]]
+file = "config/valkyrienskies/schemas/vs_eureka_server.schema.json"
+hash = "b77f59b34f82a6e24afe52db473d78c7e2502d91816a11aa83473f80c0142bfd"
+
+[[files]]
+file = "config/valkyrienskies/schemas/vs_server.schema.json"
+hash = "044a31139f6ad6e09d4f3a200975040ef74748b893c0c328d2aae2c428931297"
+
+[[files]]
+file = "config/valkyrienskies/valkyrienskies-client.toml"
+hash = "7bc51cc8918c2cf3ce007b25b85a15a849e11e81d56f9103ea1e3fbc61a2b195"
+
+[[files]]
+file = "config/valkyrienskies/valkyrienskies-common.toml"
+hash = "840e61956d9661fb1f420b588b45d0a444f4586069e5747a0c11dda4ba2d1ec1"
+
+[[files]]
+file = "config/valkyrienskies/valkyrienskies-server.toml"
+hash = "9581f74b0d86d6c79d8c6fa5b9141486f4ba908f9ea1d3dfbaec754fc82ed8f8"
+
+[[files]]
+file = "config/valkyrienskies/vs-core-server.toml"
+hash = "77fddf81e723e2900ce949d6717ca301f1b4081ba377925aa31ec9286b0c1def"
+
+[[files]]
+file = "config/valkyrienskies/vs_client.json"
+hash = "cf01bce7e3e7e4e2b132b2864a526ee301269c35eca44a690cf7f9f54760ead4"
+
+[[files]]
+file = "config/valkyrienskies/vs_common.json"
+hash = "80b0161bbd450eb2e8c64fcd3e643694c052bf43e9e79a985fb639b7a4782466"
+
+[[files]]
+file = "config/valkyrienskies/vs_core_server.json"
+hash = "938519743b7d095dfaf9b62c9c42238502028917835a0c10f030a854a38f3492"
+
+[[files]]
+file = "config/valkyrienskies/vs_eureka.toml"
+hash = "487c788dda4eec53d425e758f9c653d8f4e85c6c8d5d01eab017ea2e47be93fd"
+
+[[files]]
+file = "config/valkyrienskies/vs_eureka_client.json"
+hash = "0a7d294b51f259b447a92e368da137f612bb9ff33ed8d390b49149aed3ca2a03"
+
+[[files]]
+file = "config/valkyrienskies/vs_eureka_server.json"
+hash = "56cc120de707f4f3c6321096455265886eaa478ca915d1aafebe4c9e66cb632f"
+
+[[files]]
+file = "config/valkyrienskies/vs_server.json"
+hash = "0b854f9382b87d345abf6be7128218f561f6db875862142e031394e3854ca3d6"
+
+[[files]]
+file = "config/vanadium.json"
+hash = "fa3098da559aa9e78b1372d7654fb11bd3fc9af4b30cdc70eb8ee7dfa6b9a80e"
+
+[[files]]
+file = "config/voicechat/category-volumes.properties"
+hash = "94c1c4f70e5b995fbd71e86d4fa646030437fecae0685875b560a55fbd0d0e56"
+
+[[files]]
+file = "config/voicechat/player-volumes.properties"
+hash = "0332261861a5ace96f503e85b0d48a8df74ea6c2f3545cd229543a6afb55ad96"
+
+[[files]]
+file = "config/voicechat/translations.properties"
+hash = "c96dc7334523e6f9c8a6eae804fb92af92da265f5d1e10f72bcbd1192cd2b917"
+
+[[files]]
+file = "config/voicechat/username-cache.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+
+[[files]]
+file = "config/voicechat/voicechat-client.properties"
+hash = "91541d493636690987a377a558aec5223455273b5a46724a2de3141b3246993f"
+
+[[files]]
+file = "config/voicechat/voicechat-server.properties"
+hash = "d73cc1643e56471424e6df1d1a37a407263aae6ce47acd89fa821ffbf9f68a44"
+
+[[files]]
+file = "config/voicechat/voicechat-volumes.properties"
+hash = "d0b067a816a88867e862ad63c994337a38ae851ec4f8a0a99f285b731a2e8c11"
+
+[[files]]
+file = "config/vs_sails/config.cfg"
+hash = "7487b85661a08c324efdf3ddb7fe1e43c8eb14031bff3110aea4a630cdfe01cc"
+
+[[files]]
+file = "config/vscrumbles-config.json5"
+hash = "6a85b62fb80b583daff8eac8e11d7af0e3ee5a4f949ce1048f572ace75141a68"
+
+[[files]]
+file = "config/wakes.json"
+hash = "980bf5f47b62dab6ac38c138ce558e339074b01e64d5e624adb91bf1893be50c"
+
+[[files]]
+file = "config/waystones-common.toml"
+hash = "841ce9146cb41f15c3db2641cfa692d5ca5bf2330cd133fd4ce4afbe3515140f"
+
+[[files]]
+file = "config/weaponmaster_ydm_config.properties"
+hash = "9904d8e15cfa764fea3dbd205dfca027dcfae55fcffb794f41afa7c21572cbae"
+
+[[files]]
+file = "config/wearablebackpacks-common.toml"
+hash = "599004b2d0dd702e81d0b6768a6ce48dccdd5235bd0f0f6a8cb772c02a9d6b1a"
+
+[[files]]
+file = "config/welcomescreen.json5"
+hash = "dab27c4df142b2ef48f9a84092471b764459109abca0d098e7d36a90669c914e"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/af/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/ar/strings.json"
+hash = "29f9066cad68d934ba7b9740b12fa39b1cfb7bd0de12daee71b3edd6bd3a52be"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/ast/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/az/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/ba/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/be/strings.json"
+hash = "f02d23b0625268b27cad869b781b7cc3a1ecb127ac2f05e6f10dede979f4e281"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/bg/strings.json"
+hash = "a781882ebd1e9cd970516ccf41504f7b524aced8bb930ac3dc48ec2e08b144c1"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/br-FR/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/brb/strings.json"
+hash = "23660bb35fb3cc7fef1b2036a1ee72df71d7da429a3ea38c7d397dba7a618eec"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/bs/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/ca/strings.json"
+hash = "6864f83a4a35f39b5d8b4559fc911236815f6eadf80aefae58e8ac626e171129"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/cs/strings.json"
+hash = "7ffd4ea9112d6036b45b3414702c8efffd9089760c99690d8a4cb3160e25c456"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/cy/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/da/strings.json"
+hash = "21d10422b111110bc53ad6d1c25db1855b5c5cb555f6fb0aeefe6d85e8bd0082"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/de-AT/strings.json"
+hash = "96d13db817f0473a15ddccb96bb4a9c4f53d925ec75434516796801fe0704147"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/de-CH/strings.json"
+hash = "a5a87388a0c615ec598abde35e0b2baee3d8ba2f1d9ac9096e221021cf00e625"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/de/strings.json"
+hash = "96d13db817f0473a15ddccb96bb4a9c4f53d925ec75434516796801fe0704147"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/el/strings.json"
+hash = "2fb424866a5e5fb34b3bf78d764ab8a728facc745fac0a423e9ea1c22886e550"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/en-AU/strings.json"
+hash = "3171f7b41372ca9d2a8e7f6ac5a79e8418e8994b3364de54b76133b1c46da8c6"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/en-CA/strings.json"
+hash = "53010fa94d238a2ec02167e845e7cda679dc7454841e1abc26fda9717fd77eff"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/en-NZ/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/en-PT/strings.json"
+hash = "817dda2b6e3f67ef18f2a5b7cbcbe55765dc3dc29d2b75489315af51386dda2b"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/en-UD/strings.json"
+hash = "26a269a21ece7060685b112fdb7076c613e967621c16234abc22ecf763983983"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/enp/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/eo/strings.json"
+hash = "5386905f26b174368e7c4bde89dc3deeb74e88e9428d071e3536fe5debce8367"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/es-AR/strings.json"
+hash = "70734f2b539e6a28ff355369944d8461247a256e67f0eae0953b0dcb6c7b6671"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/es-CL/strings.json"
+hash = "a75c51c490cd730c01973fb97bdb9e67c3339cdc646a4f1b5eb34f7cd6efac91"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/es-ES/strings.json"
+hash = "1415be2784a14c5f3e61efb81d4807d662fbce8a60f917ea617656fcdd89005d"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/es-MX/strings.json"
+hash = "1415be2784a14c5f3e61efb81d4807d662fbce8a60f917ea617656fcdd89005d"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/es-UY/strings.json"
+hash = "1415be2784a14c5f3e61efb81d4807d662fbce8a60f917ea617656fcdd89005d"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/es-VE/strings.json"
+hash = "5131074a39dcbec28ff026254790a46b5894b5f1322ad0f018cf7a2b0e9e9dec"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/et/strings.json"
+hash = "07ceb78ba56ca557e0c42d8540096049018b9653f793362eb17c24b27e57863c"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/eu/strings.json"
+hash = "371ea302982cbdd74dcb758f1c946c05108e5e5817dd064d625794012c73caa2"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/fa/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/fi/strings.json"
+hash = "048c25c056481c5d019ce0a5477f4a347d8fa7f4caaf3581ccbcd9d11928466b"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/fil/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/fo/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/fr-CA/strings.json"
+hash = "82841e2040ea1ca049ccb27edca063d4faf7c676fd27e96eaaaefa8eb1987753"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/fr/strings.json"
+hash = "fbece73db414fd97f1df9b8e0e48e420622ea474f3da2ba6fdf9e3d4b297fa20"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/fra-DE/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/fy-NL/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/ga-IE/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/gd/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/gl/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/got/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/gv/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/haw/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/he/strings.json"
+hash = "52ab4a3612c7d4249323514744af8182ec5db7939c0cd12c7d2734c8ddf40c01"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/hi/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/hr/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/hu/strings.json"
+hash = "6edfb7c4be39c6f9528f0bc1b970c349423057db773449baa233ab1bb3f41159"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/hy-AM/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/id/strings.json"
+hash = "d449f0bce53d87479d23cd4dfd4e4454e49234317482af9a7ff7a95cb86ab351"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/ido/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/ig/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/is/strings.json"
+hash = "57cfc41f9f82b595a9a4cf77369a6503d3c354f0bfe8cb58e66382fa9836c6a2"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/it/strings.json"
+hash = "5def16a9312a805f805c2692910ede804e40f5a245afe022af01563f5f513eeb"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/ja/strings.json"
+hash = "4960e8a638acfec61a0ff54cb689b3e291b4d79d744b3a869472516df6d91652"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/jbo/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/ka/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/kab/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/kk/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/kn/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/ko/strings.json"
+hash = "fba8c67f50effd7f50a5250289f1be9b72432d8ce3f9bd28d1dd5066bad518cb"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/ksh/strings.json"
+hash = "96d13db817f0473a15ddccb96bb4a9c4f53d925ec75434516796801fe0704147"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/kw/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/la-LA/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/lb/strings.json"
+hash = "c13f2e57ec52d87e65580202e32abd12b7880650c38585c0ec2cd484d3767a8a"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/li/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/lol/strings.json"
+hash = "38b038c0cb9f04ae458595d8abe90688582efe916c22c7de0f5bd1c9d13af7f3"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/lt/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/lv/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/mi/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/mk/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/mn/strings.json"
+hash = "7fecfa7b0c24f535bbb0ef2d25edd1cbf3e0eef6c69bb08d75da5e9385095bda"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/moh/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/ms/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/mt/strings.json"
+hash = "f05eb388f7590866da08167a119fd11ed7cbda9449ab6f33ad14adf2f80476dc"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/nds/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/nl-BE/strings.json"
+hash = "3ffec478bc43c14a786500089235e44d1c8fefa87daa6f0ee02259933aa44f4c"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/nl/strings.json"
+hash = "23660bb35fb3cc7fef1b2036a1ee72df71d7da429a3ea38c7d397dba7a618eec"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/nn-NO/strings.json"
+hash = "a652452058287975074726fda3d8a48b80a91af61462b0e471b55071daf6f713"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/no/strings.json"
+hash = "a652452058287975074726fda3d8a48b80a91af61462b0e471b55071daf6f713"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/nuk/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/oc/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/oj/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/pl/strings.json"
+hash = "11b6418c7f4e028290d02916ac286adeba48454a18ba75241c99cbffad5c26c7"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/pt-BR/strings.json"
+hash = "63fa35777aec7ab3f29aba48243f4977461cf2617f464e7b5690dd656ef35243"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/pt-PT/strings.json"
+hash = "e7faa0729f568e6540ec75c048d5ccae8e23e0ffaf789f9b389b4e7acaf481fd"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/qya-AA/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/ro/strings.json"
+hash = "8e7861e62065963842c0ce22dd1e4baf036c548e6ae4aad540d720412fdc1910"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/ru/strings.json"
+hash = "b761321f1e073cba6b8f537e9d424f21daf1791b8e2d381a04429b7411bdcfd3"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/se/strings.json"
+hash = "ccbfc481e804dfb61768a8ea30f4c857124b1c6fbfc32e254266e9ffa1d9a6cc"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/sk/strings.json"
+hash = "ee3aa9555be39acd6ae8742d190edd0653e2fa64110a8ac4718898d02921fae3"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/sl/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/so/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/sq/strings.json"
+hash = "488edc59356647858f3134355efed66b4568bb3f68cbe55c8fdccc6e62493476"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/sr/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/strings.json"
+hash = "b10a00d79983716724bd47de317497b4b974fa30d6106724fd328af77e9e91df"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/sv-SE/strings.json"
+hash = "1c61ee310348579241c38eb8f602cbc99ffe6f9911f140635ef422d480a722c9"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/swg/strings.json"
+hash = "96d13db817f0473a15ddccb96bb4a9c4f53d925ec75434516796801fe0704147"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/szl/strings.json"
+hash = "11b6418c7f4e028290d02916ac286adeba48454a18ba75241c99cbffad5c26c7"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/ta/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/th/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/tlh-AA/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/tr/strings.json"
+hash = "83874100b44da4685f75697b7b47f92e64359b9c8cd7d1402508288eaeeb944f"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/tt-RU/strings.json"
+hash = "cbe2ff6a09104fa0b971554df4324fa84ba3b677a861a7f47e1161930ba333a9"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/tzl/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/uk/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/val-ES/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/vec/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/vi/strings.json"
+hash = "e79961e59fe757f55a93a3366967d8b9d56815cad56301907e248d06640d97fd"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/yi/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/yo/strings.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/zh-CN/strings.json"
+hash = "5b2b35909a360c83b6aec9424aee0bc2e05063737dc755f2fd674dbc5a08a897"
+
+[[files]]
+file = "config/worldedit/.archive-unpack/2e1dd752/zh-TW/strings.json"
+hash = "a19d088435d6334295d34fcf23fd2bd181a071a637ceb37cfd0dfdfb32312c56"
+
+[[files]]
+file = "config/worldedit/schematics/12gunschooner.schem"
+hash = "3803d139272270365a73e15d5e90cd000c471704f08751c16c84e2ffc46b6156"
+
+[[files]]
+file = "config/worldedit/schematics/14gunCaravel.schem"
+hash = "aeb91d63a9f4a721bcf89dafe00d980c4f859e1de096b54c1310ea6130e27c32"
+
+[[files]]
+file = "config/worldedit/schematics/16gunbrig.schem"
+hash = "1213e7a3ee6489807d920d10000c8d976194655e4fb1171ca55647164abba501"
+
+[[files]]
+file = "config/worldedit/schematics/30gunfrigate.schem"
+hash = "b5f972d8e8be555baf6d7c29f35461dd313b6c61f59989009d279fb0e414b5c1"
+
+[[files]]
+file = "config/worldedit/schematics/34guncorvette.schem"
+hash = "ea9743ed1145961a33997cb758f915afa81fbc03af0e0094db4bafd81ccc7793"
+
+[[files]]
+file = "config/worldedit/schematics/70gunfrigate.schem"
+hash = "ce275ddec2906d751eba8470b02c8216ee858a34998b11a2dc8c332a656365b1"
+
+[[files]]
+file = "config/worldedit/schematics/8guncutter.schem"
+hash = "7ddbf152b3c9fdea8183e6108c2c55d3bcf0af820cbec61ee4687402a8d34577"
+
+[[files]]
+file = "config/worldedit/schematics/96gunmanowar.schem"
+hash = "f411c7204463f4303399993cb7cdbb78456caad93548aa029306e51109c13c2e"
+
+[[files]]
+file = "config/worldedit/schematics/completed ships/12gunschooner.schem"
+hash = "3803d139272270365a73e15d5e90cd000c471704f08751c16c84e2ffc46b6156"
+
+[[files]]
+file = "config/worldedit/schematics/completed ships/14gunCaravel.schem"
+hash = "aeb91d63a9f4a721bcf89dafe00d980c4f859e1de096b54c1310ea6130e27c32"
+
+[[files]]
+file = "config/worldedit/schematics/completed ships/16gunbrig.schem"
+hash = "1213e7a3ee6489807d920d10000c8d976194655e4fb1171ca55647164abba501"
+
+[[files]]
+file = "config/worldedit/schematics/completed ships/30gunfrigate.schem"
+hash = "b5f972d8e8be555baf6d7c29f35461dd313b6c61f59989009d279fb0e414b5c1"
+
+[[files]]
+file = "config/worldedit/schematics/completed ships/34guncorvette.schem"
+hash = "ea9743ed1145961a33997cb758f915afa81fbc03af0e0094db4bafd81ccc7793"
+
+[[files]]
+file = "config/worldedit/schematics/completed ships/8guncutter.schem"
+hash = "7ddbf152b3c9fdea8183e6108c2c55d3bcf0af820cbec61ee4687402a8d34577"
+
+[[files]]
+file = "config/worldedit/schematics/completed ships/96gunmanowar.schem"
+hash = "f411c7204463f4303399993cb7cdbb78456caad93548aa029306e51109c13c2e"
+
+[[files]]
+file = "config/worldedit/schematics/old/Bigship1final.schem"
+hash = "a0243269740dfd13000bb3cf7984061f10a7dba3b2d0a9c79fc21a90bb4b142c"
+
+[[files]]
+file = "config/worldedit/schematics/old/Frigate1Final.schem"
+hash = "277976f8f4f4d4c677c84096ad588696a5704cf430746b54814538439a4b9e77"
+
+[[files]]
+file = "config/worldedit/schematics/old/Mediumship1final.schem"
+hash = "aeba4a4f806329b1cab86c8fed4112c81a6ff40e7844b65286e147b8868d5f75"
+
+[[files]]
+file = "config/worldedit/schematics/old/Smallship1final.schem"
+hash = "4a08aa9f57ef9ce129a9eaefd2e91967d77d430ffe9e0355ef36b9b79f44174a"
+
+[[files]]
+file = "config/worldedit/schematics/old/Spawn.schem"
+hash = "3dbc2c09ac5b8487ce08b5ee00f06679fd5d1966942fa19fef7c4b8a80720f5c"
+
+[[files]]
+file = "config/worldedit/schematics/old/bigship1.schem"
+hash = "23d47014fdfb425f3f641bec07eb451c256b52a02ae4ee0bbbfbe86106d76979"
+
+[[files]]
+file = "config/worldedit/schematics/old/bigship2.schem"
+hash = "77ed6aba8ef79f50e2bcb5ec416c9fc57b267d11bc94ad6356e9c38e7bd2709b"
+
+[[files]]
+file = "config/worldedit/schematics/old/mediumship2.schem"
+hash = "2bbcd0ad707b09a8a662ac92ebd98bc9d2521fccd3c840f8c7faa425d5335d10"
+
+[[files]]
+file = "config/worldedit/schematics/old/mediumship2final.schem"
+hash = "0c9fa67c6c1df014b251be07c13e11de786f6f49ddab6ec25f9945f0b8fbe380"
+
+[[files]]
+file = "config/worldedit/schematics/old/scooner1Final.schem"
+hash = "b78bb84b388c2e24954df44d0b1b8f814301aa83a620175d57d4a09692f8617f"
+
+[[files]]
+file = "config/worldedit/schematics/old/ship.schem"
+hash = "e3dd7b79779bef7e5f06cb0140ad6c650f94f2489d14a2d6caeed48f2dfa3dc6"
+
+[[files]]
+file = "config/worldedit/schematics/old/ship2.schem"
+hash = "df239d5b722e873dc5ab8e77c1c3e79da843c739e908ea8797026227895f4bf7"
+
+[[files]]
+file = "config/worldedit/sessions/0246079a-8309-48dc-a3c5-5a7c3fb7fa95.json"
+hash = "9757a6208de6780c7d86d61a75e997848a30a7e759f5e2f3e29d08ab7aa6383f"
+
+[[files]]
+file = "config/worldedit/worldedit.properties"
+hash = "796c7066274b8c90d636e4f672664bd9baee15090ca0d6271b921514f5771754"
+
+[[files]]
+file = "config/xaero/lib/client.cfg"
+hash = "43ed9dbfa5b4d6f0f3d2e8c2ced17ad298164b22c68ff11d415257a39b074336"
+
+[[files]]
+file = "config/xaero/lib/common.cfg"
+hash = "98f698d96a6d21d830a455b4ad045b70516fa63c298021742d8499e7f0366cd2"
+
+[[files]]
+file = "config/xaero/lib/profiles/default.cfg"
+hash = "34ae854b17d896d7cb853bdc28c27231a3947e91cb9f0991f372846ee3c2a907"
+
+[[files]]
+file = "config/xaero/lib/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaero/minimap/client.cfg"
+hash = "c0915eff5d1a7905cd1038d646eb9086fd1a29e2f637d53535e4da161de17b9f"
+
+[[files]]
+file = "config/xaero/minimap/common.cfg"
+hash = "2b49df024c03a369c62a303c72755e7fedeb4f4653ff53a12fd37bd83ccd4ed0"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_client.json"
+hash = "b54c6eedcb752d1235c6ea60dc365d4d1621c4c80768faaac4347e76d4e10a13"
+
+[[files]]
+file = "config/xaero/minimap/default_radar_categories_server.json"
+hash = "a4c652cafa7dea324e5f5cf3b1df46a84e54b6d4f877195857bce55a559c1cfd"
+
+[[files]]
+file = "config/xaero/minimap/profiles/default.cfg"
+hash = "5e9272d77dc24c8f2cb51615747089ebd9b5b2a711b021bf63e80e3a93823772"
+
+[[files]]
+file = "config/xaero/minimap/profiles/info_display_config/default.cfg.txt"
+hash = "903ccd3b47eff0b02ddce7af4cf103e28903c28da109026c8270dcdcdcd1f98e"
+
+[[files]]
+file = "config/xaero/minimap/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaero/world-map/client.cfg"
+hash = "deece0fe0d29f2203a9699143a6209c451e91d7ecb799489c328b0d0fa31a90d"
+
+[[files]]
+file = "config/xaero/world-map/common.cfg"
+hash = "0c229eb0daf85bd09af51f21eeeb99497a3bd50a825d5ab1ca695fb21bf6cf9d"
+
+[[files]]
+file = "config/xaero/world-map/profiles/default.cfg"
+hash = "7b24c882801bcc7f0a8aedc625d419f661fa490fa0e9d5ebe39599a1ce2dcbd5"
+
+[[files]]
+file = "config/xaero/world-map/server_profiles/default.cfg"
+hash = "d438aea41ca41e93697e059f523686935c0add482f6abe96b532bbf10c6ed80a"
+
+[[files]]
+file = "config/xaerohud.txt"
+hash = "58c9270f258d0b224bb7d0f7c927544d5fbe5f1b8027c820e1e14ecbf48fb88c"
+
+[[files]]
+file = "config/xaerominimap-common.txt"
+hash = "771a844d13ab6c2ff99f14b8fd912d02c55a1a4104361692b740c3e596084f6f"
+
+[[files]]
+file = "config/xaerominimap-common.txt.backup0"
+hash = "771a844d13ab6c2ff99f14b8fd912d02c55a1a4104361692b740c3e596084f6f"
+
+[[files]]
+file = "config/xaerominimap-common.txt.backup1"
+hash = "771a844d13ab6c2ff99f14b8fd912d02c55a1a4104361692b740c3e596084f6f"
+
+[[files]]
+file = "config/xaerominimap.txt"
+hash = "f7a4660e68cddf3201d3f146fd4ef5b372b553fc0769e2f67d220b2eb18bde24"
+
+[[files]]
+file = "config/xaerominimap_entities.json"
+hash = "d44155ad6524baf93af689dcc2f7bab16d1989475f4c91a88ee526687e4957ec"
+
+[[files]]
+file = "config/xaeropatreon.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/xaeroworldmap-common.txt"
+hash = "f02ca95d7246bd4b9c7de895c46108fff42fd5fcf9d56816b7bdba821597b58f"
+
+[[files]]
+file = "config/xaeroworldmap-common.txt.backup0"
+hash = "f02ca95d7246bd4b9c7de895c46108fff42fd5fcf9d56816b7bdba821597b58f"
+
+[[files]]
+file = "config/xaeroworldmap-common.txt.backup1"
+hash = "f02ca95d7246bd4b9c7de895c46108fff42fd5fcf9d56816b7bdba821597b58f"
+
+[[files]]
+file = "config/xaeroworldmap.txt"
+hash = "6028733f967d0d0f6a80dd236d3dcc7d2446912c719ab9a7d3f83d8624d9b92d"
+
+[[files]]
+file = "config/xaeroworldmap.txt.backup0"
+hash = "6028733f967d0d0f6a80dd236d3dcc7d2446912c719ab9a7d3f83d8624d9b92d"
+
+[[files]]
+file = "config/yacl.json5"
+hash = "d26a63d3cdf326412ba86dcc2781060bc53ed6c74ac7808e65325452e264e820"
+
+[[files]]
+file = "config/yosbr/options.txt"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "emotes/Amongus.wav"
+hash = "e483a5a619ec9ff348e310d30643d1302c5157b55db53d3dac7c532cbf6b0e2e"
+
+[[files]]
+file = "emotes/Cheer.emotecraft"
+hash = "bff0ecf72c000553aa94cb8423ae94d789dac417bc32af770fc0df8512661c98"
+
+[[files]]
+file = "emotes/Cheering.emotecraft"
+hash = "86ec655c3b31b45bbe21cf30bfcc414b248dd333e2bd18af89e41ffcd2ab517b"
+
+[[files]]
+file = "emotes/Clap.wav"
+hash = "57604fa5fcb999ef96a09f80543906f428febe6513fb13547b904813ec25ac25"
+
+[[files]]
+file = "emotes/Cидеть облокотившись на стол.emotecraft"
+hash = "42d237a1c44705d7f9b80b897bdd40c8b67b83a3b3cd0357152dbe1618999806"
+
+[[files]]
+file = "emotes/Default Dance.wav"
+hash = "5ed354f8771d089729fb05ff0ced7e17a2b1b8034773a800fecb598ea091404c"
+
+[[files]]
+file = "emotes/Family Guy Death.emotecraft"
+hash = "b36d60ceea4397a4fe14c311eece5d489b8c1b8ef12d14e436a942a03a0fcc70"
+
+[[files]]
+file = "emotes/Fart.wav"
+hash = "e4745b089fa30299950aaf3c4275ae54ca6543a6882c7a91771fd10e97a9e9b3"
+
+[[files]]
+file = "emotes/Lay on back.emotecraft"
+hash = "0889868b236fe194f933fae72c3534fc3937ddcc508570b02a48ab954b32f262"
+
+[[files]]
+file = "emotes/Lethal Company.emotecraft"
+hash = "3c866a7c0586c84876cb15a0554db568f0a8de3ebec4de31f7ba673dcb214de4"
+
+[[files]]
+file = "emotes/Omni-Man THINK!.emotecraft"
+hash = "c37ca42617089f36dd243473c70c160e5a3c6ea54f5c4cc72deb397dc00b35e3"
+
+[[files]]
+file = "emotes/Russian Dance.json"
+hash = "3f94c2e7f550d315e2eb76350312ec53f91e33e08d9a1cd99c4b4b087a5b87d8"
+
+[[files]]
+file = "emotes/Russian Dance.wav"
+hash = "eae71bc7b1da2c47bb2f8094a906971443cfca7259e06b208d0f74f965fd0a3d"
+
+[[files]]
+file = "emotes/Salute.emotecraft"
+hash = "10460f6865e405ea30cf05551144293b7d5b6bf9ba38596237a9b4cec7758fc3"
+
+[[files]]
+file = "emotes/Sitting legs out.emotecraft"
+hash = "185edbf32b02934b24489135e851a2e1ee69c5253ffc20b2f233abb9ea841b0f"
+
+[[files]]
+file = "emotes/Spin Dash.wav"
+hash = "672003c43be9113110a37a44e53901b2bc880bb870a63bde604657133bd60ad4"
+
+[[files]]
+file = "emotes/Step.emotecraft"
+hash = "9769cdbb4672e92e5007fa42f2df07f94437190b4cabe89ccb972aa9bc5a46f9"
+
+[[files]]
+file = "emotes/Toothless Dance.json"
+hash = "223e0ec0794568ceb48fbf583f7ffd6977ab55a013364f572fe81ef335943546"
+
+[[files]]
+file = "emotes/Toothless Dance.wav"
+hash = "9de356d866c1f1ff9e0b1f709b27feca773cb95ac20a6ad53930d7dde34177d8"
+
+[[files]]
+file = "emotes/V1 Celebration.emotecraft"
+hash = "5d7ccbbd2b1a2102fb1017645c8ca2e92619a3a8628a366984420f7318a9c066"
+
+[[files]]
+file = "emotes/amongus.json"
+hash = "6ae796305d5b56e7ab1f57b5407ffc9c22113524e2c2624a2bd642abc4436628"
+
+[[files]]
+file = "emotes/default_dance.json"
+hash = "8e4ab462fc583325f965259004c43966bfed0b65a43565d5394a40d064afcbfb"
+
+[[files]]
+file = "emotes/edgesit1.json"
+hash = "fb3bf193a3388748652d4fdeb6daf5d418c6155c4beee602124eedafc6a8ec68"
+
+[[files]]
+file = "emotes/fart.json"
+hash = "e0b03975090cabb8e7d58804dadd1e9a07e935d895d0581d194e77ff658b9ac7"
+
+[[files]]
+file = "emotes/lean.emotecraft"
+hash = "7f350aea4553ad0ddbd4296c430a24a0e93361c8653a03bd7b2604d1fec052bf"
+
+[[files]]
+file = "emotes/lethal company.wav"
+hash = "8589cfeef21ad7c51f77eea6c269c9a6b1fbefd5fa9deaa48eb7c9ccb11bfbd3"
+
+[[files]]
+file = "emotes/please clap.json"
+hash = "b4bc121c49a90999ab94bca9cc28f831e4927419178d41924057ae8a994e2c70"
+
+[[files]]
+file = "emotes/sit1.json"
+hash = "eeb42334cef2ad46aa2dd0dff6c9353cd93cfebce57bfa86f740bbfbc63dd8d0"
+
+[[files]]
+file = "emotes/sit5.json"
+hash = "bd335f26831463a37684d21f3933875a3cf48ecb6355696e136857ea57d3746c"
+
+[[files]]
+file = "emotes/spindash2.json"
+hash = "67b977ace0b87386a051263e52b48d39d20bf12b33f45970a0dcfe8c5f63b5b4"
+
+[[files]]
+file = "emotes/Рыцарь на страже с Копьём.emotecraft"
+hash = "40f579944366eda5bccc0c310202b154da6bb91ecf351d3a4ca645f454c519e6"
+
+[[files]]
+file = "emotes/Рыцарь на страже с Мечем.emotecraft"
+hash = "2bdcea54e62459e177e4467e0ed9f0219f69327ad446594a4ece525faecf3276"
+
+[[files]]
+file = "fancymenu_data/ac_loadscreen.png"
+hash = "68080129d0f53680e8624ab298e1758d51ee882294303a90ba8c13474dfdc0b7"
+
+[[files]]
+file = "fancymenu_data/last_world.fmdata"
+hash = "c6c3f5b5deb3446a9fccfb14491b0eb994bc3949fcce99bd41f4702fd274a405"
+
+[[files]]
+file = "fancymenu_data/logo.png"
+hash = "b24793a37dcdb3cdad94fbe4c403ef5a8831c2326d39fa3bee3d3ae849bab406"
+
+[[files]]
+file = "global_packs/required_datapacks/smitherzaddon/data/smitherz/gems/jump_egg.json"
+hash = "6b7a2cddb2d70e5847ab72292db75867a188d59f7408c85d1026a781325e11cc"
+
+[[files]]
+file = "global_packs/required_datapacks/smitherzaddon/pack.mcmeta"
+hash = "a3abd44726b3d4234242bb3773513544c3b62a45c04a1a98a79a8f57dcbd9f66"
+
+[[files]]
+file = "mods/[1.20.1-fabric]-Epic-Knights-9.8.jar"
+hash = "85d12708c4fed2180e2777bce3b32f0e77878a9fd9514c1dc8fac62902cff94f"
+
+[[files]]
+file = "mods/[1.20.x-fabric]-Epic-Knights-Addon-1.6.jar"
+hash = "f888bf057b7c4e4423e9a4f0e836584ef16900302439ee2f9313977bfa48501e"
+
+[[files]]
+file = "mods/advancement-plaques-fabric.pw.toml"
+hash = "1a9ac4888b6c071009a64b9e472716b937bda6545e334f3c3ba51b751bf1c7c3"
+metafile = true
+
+[[files]]
+file = "mods/ambientsounds.pw.toml"
+hash = "ec3674d9094a2b0d0250b82afab7a0b6dd321c6d36c0f90197962995b06ec89d"
+metafile = true
+
+[[files]]
+file = "mods/animatica.pw.toml"
+hash = "e3542efde2011e7315bb2bda8c0f32a4eda47299f82a462d2a78c93c23997752"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "2492a7266fab4c2ff411612180974b98510afb66a18e640f4de63ad615dd1e9e"
+metafile = true
+
+[[files]]
+file = "mods/ardagrass.pw.toml"
+hash = "7bd3c20585792150b98c37199084ed9a2af90bc441b97c091d95d6c5263f6b34"
+metafile = true
+
+[[files]]
+file = "mods/arrp.pw.toml"
+hash = "597e7f2ba83102b2e28a4563c57bdde56f0f77c35cbc8c008a995210f0aacb47"
+metafile = true
+
+[[files]]
+file = "mods/autotag.pw.toml"
+hash = "b9a735d5fa8a449c3f177edee653043235a3af096bba1d91ac09d53987b2868a"
+metafile = true
+
+[[files]]
+file = "mods/balm-fabric-1.20.1-7.3.37.jar"
+hash = "2324a0660cee6f5b89dcf5b54ed6c78b4a38e6b15d9136bce4b741411812a445"
+
+[[files]]
+file = "mods/believemod-2.7-1.20.jar"
+hash = "2bba3259b0f75e146413c5044378d31c73e2474b4c71eefc23bb011260934bae"
+
+[[files]]
+file = "mods/bellsandwhistles.pw.toml"
+hash = "eb0d74103b07e202b36d7e7e0957afc054d9622acf8ecb738e5856b5144a7b3b"
+metafile = true
+
+[[files]]
+file = "mods/better-combat-by-daedelus.pw.toml"
+hash = "b91695a9291401b4e09a28d7365e26513e5a2359b5edd4def897e673cd582f6d"
+metafile = true
+
+[[files]]
+file = "mods/better-farming-right-click.pw.toml"
+hash = "c53cc5ecfa13a3b12cb98ce09edac570d9c537399c1948dee950e3f50b7f4da8"
+metafile = true
+
+[[files]]
+file = "mods/brewin-and-chewin-fabric.pw.toml"
+hash = "b2ccf2a2591fc7f3884fd39e3fccfee865220f9409b193b2e88a5ee4c22d6b67"
+metafile = true
+
+[[files]]
+file = "mods/cit-resewn.pw.toml"
+hash = "2e7e61c40186800ae0492a6fc6aed81793d66ffabd39f7c57713fa74a1547ce8"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "ae11fe7c63207b7257ecb782d421655c6f56adb551b78ad430066edc94bee3b1"
+metafile = true
+
+[[files]]
+file = "mods/combat-roll.pw.toml"
+hash = "8a3432ac57fefabac2f33b482d56cb3f28af0242f4f18aa19156bd4f453e8e0b"
+metafile = true
+
+[[files]]
+file = "mods/comforts.pw.toml"
+hash = "e3228250fc238887bbad209f3d9173fff2418870fb35614ac860a4cd4f430337"
+metafile = true
+
+[[files]]
+file = "mods/conquest-architects.pw.toml"
+hash = "01ef379fbc599fe7c13d77ae2e317fb6cedeaa37e25ef2de089b62a162919bf9"
+metafile = true
+
+[[files]]
+file = "mods/conquest-reforged.pw.toml"
+hash = "4879dd74ef53958283e317570f32c61620cfd220df1478305aa5c381224f55df"
+metafile = true
+
+[[files]]
+file = "mods/conquesthearthfire.pw.toml"
+hash = "2aeeef493f5642b043299f5148f7eebbbbf965b1f4b50b90fb01174db5e073a3"
+metafile = true
+
+[[files]]
+file = "mods/continuity-3.0.0-beta.6+1.20.1-custom.jar"
+hash = "625f51cdf98e88592dcf19e0050cb957c30c59345dcb05586462d4b24943e2a1"
+
+[[files]]
+file = "mods/corgilib.pw.toml"
+hash = "2e9f0cf136e33806f330dbbd3ae665cbc5796ae78d1061d3c8b6ecd48a30f4ed"
+metafile = true
+
+[[files]]
+file = "mods/create-cards-1.3.0.jar"
+hash = "91746d0d6eb5535e1f871b9bd3e6bfbb9a2b1bbe32f0b53528dc169ed2e06b9b"
+
+[[files]]
+file = "mods/create-fabric.pw.toml"
+hash = "94a719c6336dce30b5092d4241a49e6739b03959bd59da9babf5b2d22b028890"
+metafile = true
+
+[[files]]
+file = "mods/create-ironworks.pw.toml"
+hash = "26c8faa953daff3d160b69e7e973ded62199ccc4c1b82eff76d1c207e682b5ac"
+metafile = true
+
+[[files]]
+file = "mods/create-steam-n-rails.pw.toml"
+hash = "4b4b62be5853bba283e01a92a57fa01aed457ac0ce70ec5be9c296a20067f4f4"
+metafile = true
+
+[[files]]
+file = "mods/createaddition.pw.toml"
+hash = "498303b734ce67a40bbe57df0af1e413a4e6c2b8793d8a5de33596f73273d209"
+metafile = true
+
+[[files]]
+file = "mods/creativecore.pw.toml"
+hash = "50c43b88f972372cdf5229e986ec4433724be6ac5971e54c492f8e573951de16"
+metafile = true
+
+[[files]]
+file = "mods/cull-less-leaves.pw.toml"
+hash = "ad1ee78be7479032b482ee2c4e5cc5ebb0d5f74dd2a498108a41b6b74bcd1858"
+metafile = true
+
+[[files]]
+file = "mods/custom-villager-trades-fabric.pw.toml"
+hash = "8b25f4b65661b7acc2c7a08401dbf5c64af747d600b2db21e03044eec72c596a"
+metafile = true
+
+[[files]]
+file = "mods/deathlog.pw.toml"
+hash = "9f3daccd678da70ac2df008e41541a963d95617a2e37025db070fe722a6dd77c"
+metafile = true
+
+[[files]]
+file = "mods/emi.pw.toml"
+hash = "233834513e0bf17c37562fd5a81a917ac391f92aeb9e9e8bc51bd18560b41635"
+metafile = true
+
+[[files]]
+file = "mods/emotecraft.pw.toml"
+hash = "e965542bde2548fdedc2ab3b1d9a24705d462e4f3e2c841f527ac4595b1a0d1a"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-celestials-fabric.pw.toml"
+hash = "7d523926feb744651125d7287a05908724f39d2dc0e2e08f1a78e7ad8424e927"
+metafile = true
+
+[[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "d95a2b90f4a598dd87a894a4e49878bcabaf7020c33bddd61f6105b04ed70ebf"
+metafile = true
+
+[[files]]
+file = "mods/entity-texture-features-fabric.pw.toml"
+hash = "6190d61fd13e5aa8dad47af4ec7e8aa74b8edb57027efd1d37d41520e2c5a431"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "b64a246a2066d6b8eb1cd7b9ab0e306412275ee2b3fae33ac5958c89b7f89f86"
+metafile = true
+
+[[files]]
+file = "mods/equipment-compare-fabric.pw.toml"
+hash = "050f3778bd7e97d835c9ac45287df606d48da2f4e8e201dc979bd616aca73325"
+metafile = true
+
+[[files]]
+file = "mods/ewewukeks-musket-mod.pw.toml"
+hash = "4f34d2fb8f368ddc47799a6afac01c0b8e21ac43f360e5869d5ebb9f0478fa83"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "c784cee4a8eed3f2b36172b8c5a119a62a28880d15e7f169947c935bf3bf4bb3"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "270130a47f7dea4a94b4a85eb5795a4a820c45fe1985cad6b8afaf33ee066899"
+metafile = true
+
+[[files]]
+file = "mods/fabric-loot-crates.pw.toml"
+hash = "2db199013cf0975d84318a9775102b9c7b15100f8bf8babd671aa5b8e8c1bbe8"
+metafile = true
+
+[[files]]
+file = "mods/fabric-seasons-delight-1.20.1-2.0.13+refabricated-compat-1.1.jar"
+hash = "9f0cb37f677b1c9eecf33e26d17f2505ca723349700e488eab9257fb697fd3cc"
+
+[[files]]
+file = "mods/fabric-seasons.pw.toml"
+hash = "171a8f2e687f731c96b720067ccb56e1e83163d6d30c2054866b4cb655f958fc"
+metafile = true
+
+[[files]]
+file = "mods/fancymenu.pw.toml"
+hash = "a8f827740f19c87eeeb5e80531841e47ec053ddeb1fdcf82363002c9dc9c197f"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight-jei-plugin.pw.toml"
+hash = "e2e8b83d610a726b1bc18030bfb43fe1db27c769436813c29c0c0c03eea6f148"
+metafile = true
+
+[[files]]
+file = "mods/farmers-delight-refabricated.pw.toml"
+hash = "91d77e070777044a75b782afc2e2267890e929069e264c3d0e9201eff7c207c1"
+metafile = true
+
+[[files]]
+file = "mods/ferritecore-fabric.pw.toml"
+hash = "28f53f38c111e3d6aa7f6854fa976a1456f4094dc504a929a6d4bf1f9f8cc30a"
+metafile = true
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "f0e7773218c4987d6f77c5f934e39848ca7af39d39f953f3d8f5a2c6d3efbbea"
+metafile = true
+
+[[files]]
+file = "mods/geckolib.pw.toml"
+hash = "d3237427c060742b9b724e0a65d57074c430f06d4f3dadf857ea5252602c8fe4"
+metafile = true
+
+[[files]]
+file = "mods/get-off-my-lawn-reserved.pw.toml"
+hash = "08fd6b35eea4fcfbf72548afe14bfc378a55f57a2f81e544ed63a31ddaf445e6"
+metafile = true
+
+[[files]]
+file = "mods/gravestones-1.2.6+1.20.1+A.jar"
+hash = "2d8319eebd4d2a67e65551f3006016ae6e07815a6a801a2bdabf1fa07f8b5545"
+
+[[files]]
+file = "mods/iceberg-fabric.pw.toml"
+hash = "2c1bac5d5bc9061449e91525e3564883743273cbe2eade645a2a70e8c38a9927"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "4b17a3727e15bf347ba1ccbce06cbb787aa6236eafcb9c1a3ee126b1b8efd890"
+metafile = true
+
+[[files]]
+file = "mods/indium.pw.toml"
+hash = "60adfc1ee75f10a7290e18f3e2b82601a3d3915db0c53dabe08dd17daf1c7d76"
+metafile = true
+
+[[files]]
+file = "mods/interiors.pw.toml"
+hash = "b0f6d33f833cc543eb62746fd040a73013132b988f7fbd843dbe06b8e3faca42"
+metafile = true
+
+[[files]]
+file = "mods/irisshaders.pw.toml"
+hash = "bc64bb0f72acc944a8f6fd48e6147c698efd0456d6c63c27847bcaa896addd84"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "910fa36384741dbc199805f0afde8f5ef06940d1a74d1d737b7bc1048c58916f"
+metafile = true
+
+[[files]]
+file = "mods/jei.pw.toml"
+hash = "4c44651d60493bd02bd9592abcfb40d896b243ddbed48212dbaa6c5e78a0496b"
+metafile = true
+
+[[files]]
+file = "mods/jobsaddon.pw.toml"
+hash = "643bd4c130a5ad6960a4c6ae1c90ff6ad125124559dcc56fd037ba0406f16241"
+metafile = true
+
+[[files]]
+file = "mods/just-enough-resources-jer.pw.toml"
+hash = "b38db45e00821e347147acd632bf17c91f9237a35adde827e2b8eb7c20274cb2"
+metafile = true
+
+[[files]]
+file = "mods/kambrik.pw.toml"
+hash = "a1aef67c1fcb62afe66af906e929c09f91ac503fca30d7903b174784f919a2df"
+metafile = true
+
+[[files]]
+file = "mods/konkrete-fabric.pw.toml"
+hash = "34f9d95129ee85e65fb0c4c982b76c247bb11b59ca5bf50a84dd5daae33c51f6"
+metafile = true
+
+[[files]]
+file = "mods/lambdynamiclights-4.4.0+1.20.1.jar"
+hash = "074d6c79e002790b696ebcfdd4ff2a2d57ec55228f93b47e952eeebd5baf5301"
+
+[[files]]
+file = "mods/levelz.pw.toml"
+hash = "46da76d650af422233ae0a20187b8acb2b1565afa014e22c833c61e5d736b721"
+metafile = true
+
+[[files]]
+file = "mods/libz.pw.toml"
+hash = "1549ddf6a28c530fe7e54d00a28149bf8bf1c3e66231a0aefb7b9185a827a2ae"
+metafile = true
+
+[[files]]
+file = "mods/melody.pw.toml"
+hash = "2af509457d13907cf0b48f2f0997750c07e0349f6522b87f8b4bcd1794aa2559"
+metafile = true
+
+[[files]]
+file = "mods/memoryleakfix-fabric-1.17+-1.1.5.jar"
+hash = "b8ac33d7262e019710dd25e454116616bc9ed1f714ed910594b28a4c1da5adde"
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "ece1c73bdc292cc91416eda1c7b878dc1613e9fe7ee76b52a5994011225e2aaa"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "66d1b7bc973830475a7bae8a5b823ec42fbc1ed1f4d4c514f1e6a21b20177810"
+metafile = true
+
+[[files]]
+file = "mods/naturalist.pw.toml"
+hash = "557b20e736b13e946d59b3f56ec6c49d68dac6f654bc19619427aadbc9eaf027"
+metafile = true
+
+[[files]]
+file = "mods/niftycarts.pw.toml"
+hash = "bcd4b0b165fb3a987a08eb9c4116709750e5932da3389c30a3d46de8b214460c"
+metafile = true
+
+[[files]]
+file = "mods/nuit.pw.toml"
+hash = "c7aafba77747bb44044fd0a5890874b8fe868791cd7b8cbb67672328b39b6143"
+metafile = true
+
+[[files]]
+file = "mods/numismatics.pw.toml"
+hash = "3ff60992d6aa6f3278fcd2e5d271d29237bf1a0cfaeb8066a08cd993016637d1"
+metafile = true
+
+[[files]]
+file = "mods/nutritionz.pw.toml"
+hash = "7cb771ddbe53df6039a5bbaf30aaa617d48240574b01fe6bef42bdcf6cc92773"
+metafile = true
+
+[[files]]
+file = "mods/observable.pw.toml"
+hash = "4a46d737e5f0cba4ddf57fdaa9806b3a1ddb8abdc80cf785e833f7fe4eb3665d"
+metafile = true
+
+[[files]]
+file = "mods/origins.pw.toml"
+hash = "c4c328f1f55efec94860cc2a5927ef1077f995748e6199a44f161681d567b141"
+metafile = true
+
+[[files]]
+file = "mods/owo-lib.pw.toml"
+hash = "9a0ab52020c3a2d073e71f07ce11b9d2d8ae0a17b8a3cf0c9227029a51df51c3"
+metafile = true
+
+[[files]]
+file = "mods/paxi-fabric.pw.toml"
+hash = "b1a74054201c237e898d0dabdb8409864f1f480abdaf69b738b4194dd655a521"
+metafile = true
+
+[[files]]
+file = "mods/pehkui.pw.toml"
+hash = "9e26bfad609bded0b1ed972a4cb6ed0bd66fdecd352970ffee6b50dd6a81b4fb"
+metafile = true
+
+[[files]]
+file = "mods/playeranimator.pw.toml"
+hash = "ba530a2e04476bef87448769a8d3609a9225065dfaed24a54c401c3035a79ed3"
+metafile = true
+
+[[files]]
+file = "mods/pneumonocore-1.2.0+1.20.1.jar"
+hash = "2cc05d6ba1f6908a7365cdae39d5d4b11c7ee6d86bd51ed8e3abe82608773465"
+
+[[files]]
+file = "mods/polytone.pw.toml"
+hash = "d36e2d493e06724c1616e1497073896a5e58639fb5bdabf1a8913de2efb79648"
+metafile = true
+
+[[files]]
+file = "mods/presence-footsteps.pw.toml"
+hash = "22517018388c911b457143b3934634cc6d0b4bfbf26a39fee2a50785892955af"
+metafile = true
+
+[[files]]
+file = "mods/radiant-gear.pw.toml"
+hash = "e157f8ca22800b41eb2e86eb4f583df50c729abc5385425c021b02549a20ffbb"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "c7a632600334f8643c3dca388a7e6b6b30f15607d21dd7cb1bad3f59a52f0f84"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "a716c1404c8efc8fc3c5dc9301253cb2b606ded2062d601b8e237e2266b7cd81"
+metafile = true
+
+[[files]]
+file = "mods/reterraforged-0.0.7-fabric-1.20.1.jar"
+hash = "6646644754ad8b0089f6528eb7777c43361fd5046dfac769f35839b941e96ee6"
+
+[[files]]
+file = "mods/scout.pw.toml"
+hash = "7dce9c1f8d25054c70cce6b859602a8b777421d031a86c6885a96304024588c1"
+metafile = true
+
+[[files]]
+file = "mods/seasonhud-fabric.pw.toml"
+hash = "43d02b0485c861ead84233af9f2dc1a100213c4ac33817c0d6ed3148b39bf6a7"
+metafile = true
+
+[[files]]
+file = "mods/shulkerboxtooltip-fabric-4.0.4+1.20.1.jar"
+hash = "f5077ade6b9510b3bbbd3999d7be75b6bf44a8252afb33fc795b47e043f0614a"
+
+[[files]]
+file = "mods/small-ships.pw.toml"
+hash = "b04c2dc9c70cfdf4d3ca255321255168982590d63dc517b3fd4de6d4b96688d4"
+metafile = true
+
+[[files]]
+file = "mods/smitherz.pw.toml"
+hash = "fd3962c9f751d34f66f10634b5243e407ebc22426e336572dc6487ccf1c4a3d1"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "7e247fc51fae1fdaf7cca7a94f7222341d6673b68941a933adafaa4b921ec2b2"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "356a264757b1b5d0eda01c8c09ec7dd40062e93003d1e5ee027d3215eef2e0ce"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-remastered.pw.toml"
+hash = "f99dacae134534a8ee4abbe14d02749e2028a25a00b9f87b4c46543e9c66f9f0"
+metafile = true
+
+[[files]]
+file = "mods/taterzens.pw.toml"
+hash = "7bd77c1a5ada8449695673df8566c0469901dd059b3be5a7f5c93987297da014"
+metafile = true
+
+[[files]]
+file = "mods/tavern-tokens.pw.toml"
+hash = "3e9ac097cff02f35e53d4e2b69c8e60e113f7f466cce02a98c5806bb3eb81271"
+metafile = true
+
+[[files]]
+file = "mods/tieredz.pw.toml"
+hash = "50b0983cb9db38b50c0e470731587a7c394898d62cc20cdbf309992acc09ca62"
+metafile = true
+
+[[files]]
+file = "mods/treechop.pw.toml"
+hash = "ae6a3dace47d0b6fae6b7a1a8d283837fd101cef83220054fafb230079fc7d20"
+metafile = true
+
+[[files]]
+file = "mods/trinketlantern-1.0.1.jar"
+hash = "e3d1033aab63d12d6364310119453804e2e8c49af520acf6a4fa2c13e91590a8"
+
+[[files]]
+file = "mods/trinkets.pw.toml"
+hash = "d9bfec2cf36b6bae2d85a1136560e047ab8ce1b0e9798e7b6be5d0670f65fb55"
+metafile = true
+
+[[files]]
+file = "mods/voicechat-fabric-1.20.1-2.6.6.jar"
+hash = "2f3a793a86d044f5cead52566a9c740e4378ec641cf515656134e2bf92a55812"
+
+[[files]]
+file = "mods/way2wayfabric.pw.toml"
+hash = "65b3ff569e1e0e39bc55c3227ba174a91186fdda6db697b05207a8578737a461"
+metafile = true
+
+[[files]]
+file = "mods/waystones-fabric-1.20.1-14.1.17.jar"
+hash = "c52b67d815020c393df2c645ce8323c112cad6e1fdabbcb709e7ba87c2c33b6b"
+
+[[files]]
+file = "mods/welcomescreen.pw.toml"
+hash = "26c5af3c02f437cc1d240491f24bf5654ac04b6e027c46c3637ebe28c831b363"
+metafile = true
+
+[[files]]
+file = "mods/worldedit.pw.toml"
+hash = "bd1dc13316e2aa9b56c89e7e974057f8da8d6bbfe707ba4210109fc612b782e3"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "44e64dbb7f95c2ee2caf437dc9fe0755176badc19f4453a78291dd49746edd57"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "33d2f0583171ecd90451a5da5e8f827a352fa69d0cd55f51ff2f21845a1f81d9"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "b2b74f4114afc97346085d7ec86b8e54045d3dc7a7b3d3b8aeb69e8ded659001"
+metafile = true
+
+[[files]]
+file = "mods/yosbr.pw.toml"
+hash = "bbbcf529b4c35f04e733922ca06dde4aac8d97a556e4396da25d99e2d079c0c9"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api-fabric.pw.toml"
+hash = "238ac28ffc1a311a782fa569021f3cfc93c2d5ed7773b3273fdef736b80d9fb3"
+metafile = true
+
+[[files]]
+file = "resourcepacks/fresh-moves.pw.toml"
+hash = "d22bff8a4ecb807d779784716ad315466778d0457b0d734eeeb6ff7f5a296a3f"
+metafile = true
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft.txt"
+hash = "228b13723e7dc31125ab3e4fc7e338909eaf9fcbd5df66b6136c69f4b9ca45a8"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/CREDITS.txt"
+hash = "2576bc9b1866e8346badc7563cdc9a25b9a4249d472f27d71e1376e4fbcc418d"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/LICENSE.md"
+hash = "98721f6336ca10e5d8ed3261687ba00452d55507395162dea1c5c9f2d74a43f0"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/README.md"
+hash = "dcd938eafc36096c51a8fc909e69473b10ffc4d86f475912c615832a0f2a78b5"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/block.properties"
+hash = "62e185e8e99d149d421c69f35698f7eccb96202132fcd9be6fae0bc6d4c5cc49"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimension.properties"
+hash = "d317b52f1ee515960c49ed1c352864ac908e3da9682ba264cde2389feea61a55"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/DH_solid.fsh"
+hash = "598e4d51660690a88a704b29e18521f96851bd7c6b8be343a281d17fefa4de8c"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/DH_solid.vsh"
+hash = "9fb784a0e4337f8235194c305d095ef8b9ebc39524787103a12e917fda694c54"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/DH_translucent.fsh"
+hash = "03ec7acc7d5f65b69456adba17dbd2dcedc6a96342da1f4af8c8f5a7465ad2ab"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/DH_translucent.vsh"
+hash = "73250d48322db058137397dcce4b2386a6c4266d5b18b47c9cce65bfda7e60b2"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/all_particles.fsh"
+hash = "a23848283ce8929a475c3dedf06774557816ed23822c901cba9d44a370257fae"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/all_particles.vsh"
+hash = "1fe09a620f9706bdfd72904045643b5b6d9d11844005fce1e7896f382e2db9e5"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/all_solid.fsh"
+hash = "91b4579bb350d529b4ca577d4ba9a0c0d8d3e572a4ffa015dd4b768a409b3f0c"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/all_solid.vsh"
+hash = "7c173a6b24bae9ed83509f3e0e48d532f41e93a9a4000ce5a15ba6d61528d862"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/all_translucent.fsh"
+hash = "9018240f174dc80382c4b9411ca4b0ddb08f9e27fa7d153bb653cf89df81a006"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/all_translucent.vsh"
+hash = "938e753c2fb34b11e2a7eb4aec7a30bdae22a06adb043e97c9f475dec963a226"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/all_vanilla_emissives.fsh"
+hash = "47ddb814aa8059777176527793bbb9df7a3c490c464d14fc0fde148e19c6dd74"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/all_vanilla_emissives.vsh"
+hash = "7e9b7bef38001543ced7efe49626a50bde859f18a7fe51b8c08f318ce7f78a31"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite.fsh"
+hash = "84d0525b0db39879a7662309d2ee82bd41b7c0b2d6c1de2158d2db4fcd4f0b66"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite.vsh"
+hash = "a34cafce5183efcbbc65bb71f7bba38765c3079e8bd1a2db258af6b1cfeb983b"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite1.fsh"
+hash = "0e6ea993fa676cf0face8f5047d0031db2c055c2c52f8a63b661b34a6406661b"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite1.vsh"
+hash = "2ad2e806a59663ee45ab272433155aad5bebd23f7dd43cc4f8e539b588557308"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite10.fsh"
+hash = "3235d205b173974a76ddc498660604f59a3231e8e4e9575cbfee296cd1c5c92e"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite10.vsh"
+hash = "e451cc3bf30a343a9534aea3d7fbbfde9bea12a1de96bd299f2225053f90db79"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite11.fsh"
+hash = "400e8b943a84ca7621f5a1d2fcfa9c32e8513034e27440ad7687760c6213d01f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite11.vsh"
+hash = "c6d5bf65ef2d20d8b27d3cb2877ad1efa47d06645e3708f575ba6746e34e40ed"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite2.fsh"
+hash = "281078e96ea8df8e35efe30083172bdf6cc4af0e1c0748546e3757cae9b372f0"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite2.vsh"
+hash = "163425cdd0053f0c0a6e6ce922eff2caa38a21c0ffab3f506ef04e896182e28e"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite3.fsh"
+hash = "e2270bff71d15c8730963a1a30ca3ee1cf73981e95e9f76bd5eaf65b1a81bf83"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite3.vsh"
+hash = "c8b38135a115bda1132e501be24a457950769ecffea85a6f25ae549dacc7d562"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite4.fsh"
+hash = "bed60fa3732863d302413a19b4f389f3f483825beeb8a358c49ac5623b45741e"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite4.vsh"
+hash = "d1c5b7d8ab83b0131ae770cc9105725eb0ee1665fdb48044779cb9f31bdf8a88"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite5.fsh"
+hash = "15e143035557b2ae1da04b8b228928aa80a0a8cf206eaf02e112df533e356c96"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite5.vsh"
+hash = "8befda39d12af1d88d4666014dfcf0750d293a7ec6b382c4af6d2a6ea943c6ae"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite6.fsh"
+hash = "c29a8b863b11cbb2a30e931d9234e383972b999e1e776bf7d7dfee29fb03c5d9"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite6.vsh"
+hash = "e451cc3bf30a343a9534aea3d7fbbfde9bea12a1de96bd299f2225053f90db79"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite7.fsh"
+hash = "310d7baed024e8853c661a50f995acd6ac325552adf9c3576e9819d3a45f52c4"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite7.vsh"
+hash = "150823674ca4be8bca843da0b4c606ebe1a2e3694a0eafc5ddbb80ac28d48fa5"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite8.fsh"
+hash = "de35e1b3635156e7313eac5f71b7b4f7c702af680f4ba9270198cff79c41b569"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite8.vsh"
+hash = "bb3826f15b37176b30feb3c6402a571153bb3a424a3d303ee94637314d1e84ef"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite9.fsh"
+hash = "48e81190fd6ebe76afa4ffa9333b61262ab3d2981eabc871dd8585a14448119d"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/composite9.vsh"
+hash = "3a71a0faeb11be4446b2589ee196640e61f541ab78dc366c8e5043fab578bc7b"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/deferred.fsh"
+hash = "f3dceaa363ffb8b7904fd6dc08eaa6f30532e058c55cec2eb041e29ff17d6216"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/deferred.vsh"
+hash = "553b78383f49893480ab1474c40927d7b33c332eedd2e0182c209c6bee815ee8"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/deferred1.fsh"
+hash = "4aaa4991ce8264d245b3102886cc2143176074ef52ce38a7e941ff24485df161"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/deferred1.vsh"
+hash = "73287d6fa2dbd1b37900121a5d5da4fc1c68bb3cc178c809ff1fd83e8dd1f8ef"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/deferred2.fsh"
+hash = "da613857f3e6c8912992016f39199094186dcb28a416a425d3d102061c065eac"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/deferred2.vsh"
+hash = "15192ae498602119a98cd53688ab452159d9dd542add129ba6e67b840ccc6ecd"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/deferred3.fsh"
+hash = "ac635f39e3d916230f69b5f381d0e670081899387f7cffb8c77e768821bf408c"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/deferred3.vsh"
+hash = "00029a5019a74cabe28a69debedc8d0a6695cc1245d7b65b512fa903a1113045"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/final.fsh"
+hash = "d144349aec6701726edd31f1b5a044c333eed0f681a9a6acdcc9318f97dedb84"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/final.vsh"
+hash = "3bb879241eb503a42b11784aedcc9d44170211ab2d67fe2fa38264c9709284d4"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/fogBehindTranslucent_pass.fsh"
+hash = "09255ff542cd68cc5d10f3c0af0b48bc581f1625f99dcd32ebcb6d9bd6c32eaf"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/dimensions/fogBehindTranslucent_pass.vsh"
+hash = "c3b84e7100e6c201d6fd45937eb198d120ee6685e99bb442e9e8354772e00f20"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/entity.properties"
+hash = "2e8e9b9c72c554a1589b7c2facdf87ad1be89adbd8365707bfb5d6eecf73740a"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/item.properties"
+hash = "7cdcc254718929439b0b90d639efb8525ad1c7843d7fe23f0aa2fcd8872cd1c4"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lang/en_us.lang"
+hash = "5d7e42888936533a850a045eacbfcaf1f88aac9d73f5ed50914b99c90a3212f9"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lang/pt_br.lang"
+hash = "ae9da2c4e7d3f9592e2842500ca23b3e7bc258cbacc98a09582c8572aadb0439"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lang/zh_cn.lang"
+hash = "13fce10430a87c74032d38f7e4b36aa21d56b3b5d189a8ea941d4778df0b2802"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/DistantHorizons_projections.glsl"
+hash = "6e0c7b7e476747a7a2295d49d0f0ddb447eaf720d1a577a93f1087d5ba3b9a6f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/PhotonGTAO.glsl"
+hash = "cf66dbf2b940da423e0eb0f9cab94578b0634ebba276e66b8d13167efa000fa1"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/ROBOBO_sky.glsl"
+hash = "c02a49baa62bd595f60872e1af73e2c26a09c88e5a3358dd124fc088071e50e4"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/Shadow_Params.glsl"
+hash = "4b487b68a01a7899671bfd102fcd1b24b74eb9815d782bcba9ee2f3886c2cfce"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/Shadows.glsl"
+hash = "d81161b50cc6f9ae1e0eafebf7035a4182fdb5457e07404cce25efb0ede87ec9"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/bokeh.glsl"
+hash = "45f16ff8a3d914e48ebd0a123e829698ba3bfbad7effc7b246f7a1f0487570d6"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/climate_settings.glsl"
+hash = "4e2a46782963dbfec285881bf86ac83bb49927d5e79e828f623aa44a525d1b1e"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/color_dither.glsl"
+hash = "15961a5cfe4b37600050f9a0bd50cedeaeac3588f3d1d63955abad0a610b2ce9"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/color_transforms.glsl"
+hash = "32ff7168d71c54ca2943ba63acd0a3767441ff932e9bb99ab702bed41ecb3ced"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/diffuse_lighting.glsl"
+hash = "e2333a7a425ed24f23efe383d979b0cee8a7e48eee7b6c3d7817923bb45ffd8c"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/end_fog.glsl"
+hash = "56a9d278411cacf791fe63d5a85849f9fd63e741c2872a2cf04cb3b70a7767f8"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/indirect_lighting_effects.glsl"
+hash = "a904a66351afb41dfe8eb7bb686b06909afcd09bebea71a740ce2e4b94292cdf"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/lightning_stuff.glsl"
+hash = "640cd4c64f6419ad7ad9a55c4f023cd15689ffcc48801b8c9d36066ca0acce63"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/nether_fog.glsl"
+hash = "26651f1702743ee8da7dcb24c17215c3d9fdb0e762a5b1fc7ee750ef3d027cff"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/overworld_fog.glsl"
+hash = "dabc6229729c7c493a72b4525df3655895c82d58d16c9cdca528b5bce1e58172"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/projections.glsl"
+hash = "7a2a72b7c04e3a7772a92497dc8d4b127e0d5b6b0adc4ecb52deb6f1cdcaf7aa"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/res_params.glsl"
+hash = "79e9d9dd3e38f94dc362a65fb653e2593f464ac125911fcd5d27ab582602b379"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/settings.glsl"
+hash = "9e5566466680604b78b916ea4896414004e7d2534c4f1b91aa0277e974c5b439"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/sky_gradient.glsl"
+hash = "7e737fc9ae3ca581a15dedac5d580114cedfb76ffa728b22b4dab63497712c32"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/specular.glsl"
+hash = "5f40fdf419692b823d729750042787816f22f9d50d3c08e2b710e0fd1fd31552"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/stars.glsl"
+hash = "4793dfce8a2143c5a1dba4af7c5d1156d7e6a0627d38b73e2a444781121e746b"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/texFiltering.glsl"
+hash = "8575f5a87133843f79c884743ed49430ef4750c82bd9e8c6497fac097060f2a4"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/util.glsl"
+hash = "70a0f58d7e9ac5ea3e1905b9d8aab20a19d3da2d6fb18314d84da94a2a3c10e9"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/volumetricClouds.glsl"
+hash = "a94c427dedcde1820a04ad4120aaf0e3b0788b757f220576aa2806730b0f6303"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/lib/waterBump.glsl"
+hash = "9b52a2d14f42f07654587313f1d10e0c7a28c7f30c70495b4ebd0eedf3700f34"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/shaders.properties"
+hash = "80de8195edbe1b1fb9aa3b23815378b2db5b593ce584f3062b58ed18cfb5817d"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/texture/blueNoise.png"
+hash = "12d5213f40b9fbf8b98f990dfdcd0627d6abe0dc96d402b471175cf54ea23e65"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/texture/blueNoise.png.mcmeta"
+hash = "7f447458dce74ae0fe936ba8dd11f0cdb30e36d4e99ca93f82ce8966d25ed9d2"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/texture/noises.png"
+hash = "77d1aa0c2195a4f644296b681295865cdb3c71bb6c380b69c2f43338f653acf5"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/texture/noises.png.mcmeta"
+hash = "7f447458dce74ae0fe936ba8dd11f0cdb30e36d4e99ca93f82ce8966d25ed9d2"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite.fsh"
+hash = "282615b32164e879f33e117bf57ea98072523848625d2da4d6d667a1359f0c3f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite.vsh"
+hash = "7b13b397cc71d771f4a5fb3013e2595d5b7956931cdacd84bb80a1eb40802bac"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite1.fsh"
+hash = "1d0b8bf1ccd7ccaa1df82c04205b438abe6d1db1e510509a40f48159488195df"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite1.vsh"
+hash = "7e9f7402ad2e07dca74528409b0062285fa34da536a52fead98632e562da6830"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite10.fsh"
+hash = "f7b028ff63492a1c8f12f2df0da7b785260762b589cf4327395362a0c59dccf5"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite10.vsh"
+hash = "f49645c75024b48e0cd04ca55a42fc53b37da1567f09cda16a3bc4b58789233e"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite11.fsh"
+hash = "4bb1e5145eeed7be4ac67a6ba1a2986a515eb168dab5b82651832c5eeada0860"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite11.vsh"
+hash = "ea0f1a9930b4559c5980bd3b663ad46ab47bf56d86ef4bdf8888f04f75e1aa8e"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite12.fsh"
+hash = "bafb35000a5f1f3eee4f0efdde2ff62cf8d878afac48e3d7a886b2796b0e23b6"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite12.vsh"
+hash = "28177dd4f153eebe0fd3570ed24451b091863b31b5bac972d2bc157f5b678aec"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite2.fsh"
+hash = "11ecb5d89b9b4262e68028e12fd13d766796b92ccc216715d856ffa2f17ab5e1"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite2.vsh"
+hash = "ef653b0df5ea4a336c456367e534a7edd41a25d8b999327600c4f543065c032b"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite3.fsh"
+hash = "c853e24c78f9652a76ed644ad77f517d89cd0de184a62b5a26a3874a36a132ba"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite3.vsh"
+hash = "ede6a5b2e4739d4789bd2045fdbee540c7970a7f15a99c15dd734c25a78e849a"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite4.fsh"
+hash = "78a7ff59f7ea8e1d39f2808257fc43f6ff2c56665a3e7524fcd1d4c945778909"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite4.vsh"
+hash = "ef324d41df02740dae73080f851d0fe3575db848c2e45d6e263a3809137d7195"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite5.fsh"
+hash = "52651577f858762c711f94fa15515886a5f612cbf985ed25c55f407a78c92cef"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite5.vsh"
+hash = "4d92af8d81abbcf338e711aac56c1ae4eb0c4162502b93bdab862f9374aa2746"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite6.fsh"
+hash = "f1664ff29db66f372b64fe49119e88021fcf5e75c0e68fcdb709c353582b58c5"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite6.vsh"
+hash = "09c393d06ce25c31749486d68b4e5276243d906a24a787e1b4ed36b349bba55e"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite7.fsh"
+hash = "d4de5124f77f9c071f96256bdc1485a53a32866a9d6e1328fa33e2d7825660e8"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite7.vsh"
+hash = "0509971442171127f43c716c3f9ab04f3b072b9a424a9882c1e2de076b5f4234"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite8.fsh"
+hash = "393ef6386a1a32df027d647af9cbd349f7c8cd1a984e422be3dfc11f4cf40866"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite8.vsh"
+hash = "1b29969c2aa62dce2dcf5ebf6280e3edeb388f915748185b39abf26b949c80e2"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite9.fsh"
+hash = "ab02b11c1a91fa0314302c7139ea2982e0dedbd3241d68eb2767d0ca2f341ac4"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/composite9.vsh"
+hash = "b2d7610816a32604e1fe5ab5553f3e265c258f16275a23d6692872fa81841fe8"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/deferred.fsh"
+hash = "9a92c3f0d5b5d0cd6ebf4968375cf7034d96a73a44b57a25325b73fd4c264dd4"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/deferred.vsh"
+hash = "87640f37fef90b3614e8229e174392c08516b49360178defcc057d00cd14ca0f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/deferred1.fsh"
+hash = "f0973adbe6c6111b828150ef977b55eccadfae05baf69b0dcb0c732b3bd232c5"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/deferred1.vsh"
+hash = "70817649eecc01462a0b339ea72cf805110869fe08a1310157f3fc313285fe69"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/dh_terrain.fsh"
+hash = "a847b4f093995a811822b510d8b164cfd77e7dccbbb8d0cdffa2986f3db5fcd0"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/dh_terrain.vsh"
+hash = "2e68f5cef3244385d67154160cbb1b2af7b1ba99f15f6ff6963e4c1de858fc23"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/dh_water.fsh"
+hash = "ff5c77e2e34ce0ae79ac765bd1237e24f4fe6bc44726e70785cc32e98bf00cd9"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/dh_water.vsh"
+hash = "c891f09d5504a105c07d1ebe5c78067dc269bb236f646e23f8abdac6bf8f9059"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/final.fsh"
+hash = "788ccb1a8f3b49f390436cb468417c1d419c28447ca49004c8a9afe5ce6ca859"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/final.vsh"
+hash = "da3cd92f2b93e2befb6d69c82529d977fd9dec412d21dd8febbe48dc88c3029e"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_armor_glint.fsh"
+hash = "32e811b3025864963481994a0ff4ba59f913cd3416a34d5be0beef21cf54800d"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_armor_glint.vsh"
+hash = "b2e4370a1c5ef9702ce07d6cdd9f9ddf612030a9b7d1070a7cdec0a2cbfa0f84"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_basic.fsh"
+hash = "a85b3f7402fad33d55cb13694fff567ef98b7d277fb09fccfda10a57c498c610"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_basic.vsh"
+hash = "5227dd3169895dd813a0289d0c74ebced00eff631d1c49f6efb857563d13db75"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_beaconbeam.fsh"
+hash = "d99c4fc07d57177437042a9bb4015c45fb7a5306c6dbdcde9047ec1d79e776c9"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_beaconbeam.vsh"
+hash = "cacdb30330c55c45842c766c53dca496ae82a7f2e00a5d43506940c5f6080f1a"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_block.fsh"
+hash = "5fd42f20ad175e1cf1d356be468097008cee1adc14c4cc5b6e3ccd103209764d"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_block.vsh"
+hash = "fd961db5518c9b9b8ff4af847fa5186cfd87ae5df00bc183a2247202d4327bb9"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_block_translucent.fsh"
+hash = "596152d57ec9884f0a70e4b7a5353e2bac8b9ba67897888263316b698d5b9e07"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_block_translucent.vsh"
+hash = "2cf20ecb484d7b397c8aa9a3d7399aa2a4eeb2bc4f277eaa3003c94d19d41d3f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_damagedblock.fsh"
+hash = "822fdd4e80b94a358080e8787c86387bce033da14801db79250a19d174e88f0b"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_damagedblock.vsh"
+hash = "738b9e893b93eaa2b0a6754f82a2fabf53efac471bd6713ce259785ae8f719ce"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_entities.fsh"
+hash = "aff5ee5bc7cf4019a4c988be21660a38049e3ac7934e4f07697ec5105a1c8d43"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_entities.vsh"
+hash = "c732186f71ca5744e1da058b7bcedddc9f04e815c373ccd65677ff960ffd13aa"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_entities_glowing.fsh"
+hash = "98a5f42db2d07d4fcb6acd8a2aec22443ace778c2cc653148f83794b27b2f09f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_entities_glowing.vsh"
+hash = "491479dce079af7f2a6f053038c6e013fc9772c5923b225f0ca0289371741e63"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_entities_translucent.fsh"
+hash = "49dafdb9e26c6928c65fe85b39cfbaeecea659338b93e27c2cff2fbbdd82a52d"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_entities_translucent.vsh"
+hash = "4a3fa72b5297a8e4714bffb073e50abc52c50ef73489f4c9c176548beeffa7e7"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_hand.fsh"
+hash = "3df8f73bb8e8a5f7b19bc43fd830983a010b56f7d3fbb36f8b8a94509a32f7ec"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_hand.vsh"
+hash = "117aa4a5d23beaea92a5464c95bf14eddb3534b82f212a1af750d399d09087a9"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_hand_water.fsh"
+hash = "206c62116e9c4caf0ef49c7abb896f9a9685286228c39d235ff3856876a0dc64"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_hand_water.vsh"
+hash = "ec240a2da5f42fc98fd4daf7b29331cdaba467463c15fea297dd63a1a238ca64"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_skybasic.fsh"
+hash = "11403a84af9a8f792c7f8314e47a4baf15357794a103c7f46ad182e597f816d8"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_skybasic.vsh"
+hash = "71fb12008e1e39faf821eeac1026c05c879b823be7eccec6ad87a423cdcbf52f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_skytextured.fsh"
+hash = "11403a84af9a8f792c7f8314e47a4baf15357794a103c7f46ad182e597f816d8"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_skytextured.vsh"
+hash = "71fb12008e1e39faf821eeac1026c05c879b823be7eccec6ad87a423cdcbf52f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_spidereyes.fsh"
+hash = "2571f13b24309a1c9b2b98498447cb31269650b8e2438dbdd7ddc4caf981ae03"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_spidereyes.vsh"
+hash = "7eb36b94722183f8570e14fb9b6a4a254fa93d51ffd0b478a6363c9577f6ab6b"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_terrain.fsh"
+hash = "22b6ae58fd2a9a3a8516cd266b54b22d3252b31c4b947e74d90bde58f242bdeb"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_terrain.vsh"
+hash = "5acb3992736112bd60f2add7922d38c34a2719ba5bc3a7078abcd0ccdfbabe18"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_textured.fsh"
+hash = "13d57dc8b0078e528e4d79864b310523cb6a2c78c880785ac054118dd01f367c"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_textured.vsh"
+hash = "c10a13aae84adc1ce31df92772cf5168cc4af6b4a9d7bb2c20f4b43f73ccc03b"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_textured_lit.fsh"
+hash = "4a4377a3869c7639b1ef2a679345a3f21c6a161c62d435834c86eb3369a7f721"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_textured_lit.vsh"
+hash = "05ca228a17cb0d9cd8f0dd1ee63c9ea835497ef6e1d4d862bcb9d89ca8e664ec"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_water.fsh"
+hash = "3c65e9e1d34aefb899ba9acf93372d26aa282a9132052f5f8f4ffcea9f2e6c02"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_water.vsh"
+hash = "0d82c4a9c9ab7a6fd7e1087993b535bd41d3ef281b66038998a0f0597e565ac7"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_weather.fsh"
+hash = "746c1ebde7390283462de090207b4f6c74aa9842b0a559de66b00b732b85e7dc"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world-1/gbuffers_weather.vsh"
+hash = "eeae836fb5d129b7f2e08f064749f4b605420bfa9e1a5cb293894b5a209f0474"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite.fsh"
+hash = "2b93a360959d8b8f875411c439d00c63af1d4b0dc00740419f4542049c120fa8"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite.vsh"
+hash = "ad8fe99340f65bb8b9a71e91c572d9b133809c6955a476cb94a97615b015cc13"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite1.fsh"
+hash = "6c7bbaf4793ac0abfcab2ff85ab5019354348175c777edcc125536ba67f02740"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite1.vsh"
+hash = "d9080d8b3e047ef93b5ab4d7e264eab61b4602ecaddaa5c67a24a7a5b4aff8fa"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite10.fsh"
+hash = "690d6686daf07aa561ff0d26b3bc87dbb148f23eba63504d83b9acb849809e60"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite10.vsh"
+hash = "148b177c7c726fe958e6e6875f5f790b1aaa86a3de73c19629d20e24ba91dc46"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite11.fsh"
+hash = "a8c5b161c931e6334db86db0537a03fcf51d1c95cb003d79fa891f81e2d00b2f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite11.vsh"
+hash = "bbfcd9105c46c960b170a504e40a014f655c5459a6bc6ca2e77f6b62ce0a49b8"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite12.fsh"
+hash = "499d03d3da6dc780df0763a3eb54e543353b6a3c38bd6dbf671993c09c97f3fe"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite12.vsh"
+hash = "029999e32bcc3ada54666c9fd8ceae7596397a667568805064a9bbb9d4c4d4dc"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite2.fsh"
+hash = "707c787a8021ec9906ea80e37ee664b556a827bdd40445442b3db9b849ebe36c"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite2.vsh"
+hash = "3ba0a546e8633de457a15ca90204fd25f55db27fb332c13c8c764431347466c8"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite3.fsh"
+hash = "0e2ed7e6ea098fa822d64f34804a23ad939b02cc17dbdbf1cb401a6afebec1d0"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite3.vsh"
+hash = "4738ebc9618d61a543061c68feb697bcd412e29e6acfece0bc154fb1b53b5e07"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite4.fsh"
+hash = "d46031be67969cc3171b2ee4a27f3681710a15b5fefecd6cd3c7f7ee0bbfe2bf"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite4.vsh"
+hash = "28b613f594faed0befa4f7ef7edd3a3daa5c862830f97c583a6d8a9407fa7c40"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite5.fsh"
+hash = "3c3aafdf7226bc20c5709027403ccb2f78dd8f1433b2f2561aaf3dc0fe44bdaf"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite5.vsh"
+hash = "1a57728794c02aebc99470ff4903ff35672d93dd7d4589e57d6bf7c4fe340dcb"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite6.fsh"
+hash = "9d225c0bb34488cb8c97823e4c2bd0cff8816f2f526ce19b9b76ab4de94118bd"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite6.vsh"
+hash = "54ba4499d3a4d354466c7c7224fe2d382ec4015405631d9c223a033bdb943c02"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite7.fsh"
+hash = "665eb23fb1f71648560129116d6c2076c1e2da0b025acd4715b84f5bffb4e56f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite7.vsh"
+hash = "f813e355e807b87bcd0eecf53c143b96ec1751121f5498c5d475cd7220adf137"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite8.fsh"
+hash = "76688afb9a3fd8d0693c9d76ebe2796402a94a17c54fe3183a8b6a3eab10f020"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite8.vsh"
+hash = "341b0d24be4bed5acdeb7d7754d68392e808996770a9c9fcd16c84a8dc114e3f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite9.fsh"
+hash = "3549504c5b2772c032bdfaed51c19ac06b9d6dee33884a282113c3d96fa36683"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/composite9.vsh"
+hash = "d93aa0cf185c5d6d756572b3573a8a370e44a2a8240c47e3888c7fb40facdf2d"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/deferred.fsh"
+hash = "e73c25730c12eea8cbe25277e6edfdff0ae58ab8368ec1e145415e810f4e4937"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/deferred.vsh"
+hash = "6f24e70ca0f471c130cd3f3727b48d5f424fe4c4feb453ed326fcd335124c1d1"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/deferred1.fsh"
+hash = "b8cc03fbd688852de865a33be9ed1a6951cd1caafa9976cd808b893bbb25082f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/deferred1.vsh"
+hash = "7905cebfbaa1c09267cd3d2e50098e02982554d39c5edc3f438ec9b9ee1dcecd"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/deferred2.fsh"
+hash = "4b08c5e32f0e4c449895a0cef34d94ede8b7362b09c7bb2598214b8473f182e9"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/deferred2.vsh"
+hash = "ea46bec3c53bde537b13a4f662ce7438218cf3d8693082a550ba9d3a187252b0"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/dh_shadow.fsh"
+hash = "0eaeae1f0e490b74bd9f6ace28d31f354e7a590a5548eee538ff2b62f24f72f8"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/dh_shadow.vsh"
+hash = "c56833bf71e410be7afb668fbffb5052299102afebf29d529e265836c570b5f0"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/dh_terrain.fsh"
+hash = "65b4029612ea2a77ffd3122c6bfd481e0c366f1047887c06945352a4652164f5"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/dh_terrain.vsh"
+hash = "4da255d9181b5a2a235ce5df774166d3f49677f5b08590b8a93d26d6add31152"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/dh_water.fsh"
+hash = "74cfbf1494566ebf043ace13eda2fee3a79053b33a14ddd1a01fe75c68541648"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/dh_water.vsh"
+hash = "d10f85fea62ccde20b1420ae1763b986ad37a28915d7fcf3c45f716d72c985f1"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/final.fsh"
+hash = "42f61fd456b9ed466078193cf417d09b71971d1b9adc2c8d866cc6d37f00c5cb"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/final.vsh"
+hash = "4160d7407e0324da168d8b3803b2cb8f07802806c6013650c3119ba30f2d6d4b"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_armor_glint.fsh"
+hash = "32e811b3025864963481994a0ff4ba59f913cd3416a34d5be0beef21cf54800d"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_armor_glint.vsh"
+hash = "b2e4370a1c5ef9702ce07d6cdd9f9ddf612030a9b7d1070a7cdec0a2cbfa0f84"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_basic.fsh"
+hash = "f4eeee4fc69cbae43dabca23e9326077a555ba5a1327ae17d7dad1baa1d92203"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_basic.vsh"
+hash = "85f4f8e630388ae274ecb914de6d769c50ffe2495ce46a40012e85bbc5a9e98c"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_beaconbeam.fsh"
+hash = "d99c4fc07d57177437042a9bb4015c45fb7a5306c6dbdcde9047ec1d79e776c9"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_beaconbeam.vsh"
+hash = "cacdb30330c55c45842c766c53dca496ae82a7f2e00a5d43506940c5f6080f1a"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_block.fsh"
+hash = "93f00fbb3d8abb170affb7e95a07a43ef0e999e5e70c48847205153650e889da"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_block.vsh"
+hash = "9f373bd6391a137420b349aa73aff9d52089f722c659440477a06b758cf1b8fe"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_block_translucent.fsh"
+hash = "31cda67fccda7fbb3ff85b1424975ed90a9529be5466d26f75523afc3d3982f4"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_block_translucent.vsh"
+hash = "ffe18287237ae2ae7dc1a8642312d257a260525d5efa5f652b6819e5c8a94f72"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_damagedblock.fsh"
+hash = "31b6e2e3be02c5c5983aa94b256a6babe784b0c13b9a14133e07a49a9896f5ce"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_damagedblock.vsh"
+hash = "400339bf241bda940e0de681f982d6bfc1b0603b6f43be68a12cbb1d9412d129"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_entities.fsh"
+hash = "12fdd6ac49c40fb96b4469f8b7f8966dfc295ce9afea956b8f5a2d8d17db3e0b"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_entities.vsh"
+hash = "6de54e5f8f60a2b5cdc4ed033c3421bfe346fb354eadf458f82978fa939ce3a4"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_entities_glowing.fsh"
+hash = "98a5f42db2d07d4fcb6acd8a2aec22443ace778c2cc653148f83794b27b2f09f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_entities_glowing.vsh"
+hash = "491479dce079af7f2a6f053038c6e013fc9772c5923b225f0ca0289371741e63"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_entities_translucent.fsh"
+hash = "08fe33469e15ad5bd5654bd6c097d9cd9367e34e8116c0be48f0f9cd1b107289"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_entities_translucent.vsh"
+hash = "48a359d825e9443236f4849a0fcdf66720dfa818dc357ad7e1d21312b921f1c9"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_hand.fsh"
+hash = "0b2edfd336b357c67cbccbed5c1912f703c90833a9e4a03188cb7156c0a59ace"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_hand.vsh"
+hash = "f838566a848b848e6b980ec425b723a5810eb39c0db645cc4a5fb6acb1cd0698"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_hand_water.fsh"
+hash = "d1e6d0575cff5658fa3ac59ed58c699a1fd84b375f80ee07691d3a41db61ce15"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_hand_water.vsh"
+hash = "1e7058c28bce936b91d3b10bbc0f5f68fe9aadbb71359b45430341d3d8df1016"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_skybasic.fsh"
+hash = "2b1bd3049d26d048f7107fe032265763b5fc2b0b826616e95184d615c5e0d6c5"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_skybasic.vsh"
+hash = "71fb12008e1e39faf821eeac1026c05c879b823be7eccec6ad87a423cdcbf52f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_skytextured.fsh"
+hash = "2d8b9251500e9199680432bbc9f7d52c2095dd9c46397620970486ba65c3d8d4"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_skytextured.vsh"
+hash = "c4a05166cdcf1ce9f24f206b63ae232c556aac171dbc442d38122bdba07248ca"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_spidereyes.fsh"
+hash = "2571f13b24309a1c9b2b98498447cb31269650b8e2438dbdd7ddc4caf981ae03"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_spidereyes.vsh"
+hash = "7eb36b94722183f8570e14fb9b6a4a254fa93d51ffd0b478a6363c9577f6ab6b"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_terrain.fsh"
+hash = "84751725bc9031efe4f861794a27b319f7f1e5c59ac3332f8dcd3eb0c03a9326"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_terrain.vsh"
+hash = "855c4ef2803fafefeabc725deec032d1094ec2e15182bee48226eec577325674"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_textured.fsh"
+hash = "023a8627ea3e965ac72cac1bd82e29f0b7dc638b9b3f7758cfdfad6f7ad9dc39"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_textured.vsh"
+hash = "8a5efa206d9802ea6e0c10f1e3f9fcd9e523d4d94d35e19c8186382e12455619"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_textured_lit.fsh"
+hash = "93c74fb01dcabad4b6732db52c2822b289b2c5463f6e52dea4bce34e2e9f1348"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_textured_lit.vsh"
+hash = "4e569dc05133c669acd1a0c74cbe75046c7fb32a59aab67ff460d34979dbcf3c"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_water.fsh"
+hash = "a8462542d26b824abbcaefce2529065280c2fe433b3273114ba870bc32e6e86d"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_water.vsh"
+hash = "25cc06341065eafd80daa646eab2668e8b52e7fcf1c33a355456ccff72acb981"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_weather.fsh"
+hash = "950d1c56dbc5590d03a870e88804516fabd9ac540f0dc95ea9264896dba88dac"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/gbuffers_weather.vsh"
+hash = "1a0e1d208613a432994e4cd974dd2cbd17162ebf5dcf1a15ca02dd69a12e5de1"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/shadow.fsh"
+hash = "918b12d54e310e211c23fec2d19a4b6fa30a5de210a13d0cd30d329d32042879"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world0/shadow.vsh"
+hash = "05b6899004b4e83a1656f60a15d740ccb0d02ac4733aa537ae2d112864d482ea"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite.fsh"
+hash = "e756ed982aa7f9c0d2a67c529d40b138aa3780b84c40c7d922abc28e75235d47"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite.vsh"
+hash = "363d2a5d69d5652e88d03611783375a4017426b0a14cce351aa6ef5a67da8885"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite1.fsh"
+hash = "9e48359d91262cf2288c2d014d2b7cb1fadd569df233d16517ba0b09f2f5dcc0"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite1.vsh"
+hash = "677cd3073fdaf417f91a35745b570ca8fc5c452754c47ad8513092f9363716c0"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite10.fsh"
+hash = "25e1893a67da5f30f02c88e3f16f5002472905d7acabe4e6a8fdc686425f0b46"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite10.vsh"
+hash = "60890821f40e5fa244bf6cf33814a6290a90d19df3362285df0714a05001019a"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite11.fsh"
+hash = "e1bb54499204e739b7f9472c833278cf8b28452ba78073abc72567138642897b"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite11.vsh"
+hash = "e116001edf0449f0cbe1dd8005ea2c461355af636fe0fb5fafa024336504870c"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite12.fsh"
+hash = "33792554a39c1acbb8ffa43262bde02d8e0ce9dc482304e0731c83e3e55f97b9"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite12.vsh"
+hash = "552cc0b43d1c3b435b3055decf15b1fa5795fa2375be00407c4cc9352c5df827"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite2.fsh"
+hash = "7f627dfa19450f6549e451e18b441a30c3189e9d0470011eb86eefd4356340c2"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite2.vsh"
+hash = "c32a362bd0d76b73971b1e42c0000c143574a3afff86bfe838dddcb825347575"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite3.fsh"
+hash = "80f7b61ccb950eb4218696e85cfb26b60b2aa9785a13c324020e11798b10559e"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite3.vsh"
+hash = "aa8b3508796ee6fde89c6098d1f85965ec27792ca07c6da70f14f0af358e21c3"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite4.fsh"
+hash = "c3e0c02d15c4f836674131b9b358bbe021a7abc238e8481a9c513da986a9ce45"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite4.vsh"
+hash = "8127249c2b30d77a1f0c8d29c4dcffd152c3466fb702721e20117409bfdf739d"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite5.fsh"
+hash = "35ac2a7012df32a8b4255bfa13a55ef0b94aa59632b3dcdc4e1886b76abb1acd"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite5.vsh"
+hash = "ed75b25e7b99db39d5e940fa3ad56d2936303b94675b61f27eb6751c542e8eed"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite6.fsh"
+hash = "cdf06846d4de2ead6fa912fa980d5f8638ab5810450fe97955357a974ccc2ec5"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite6.vsh"
+hash = "f6e2d40747e07b6faf878b665335a613d328456d1a913f23c36c41727655f162"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite7.fsh"
+hash = "2ad9632895919c826d11dc1ff22758a9d218d51b49bb442ec8c12710c8e968c0"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite7.vsh"
+hash = "f8a67541a2c0eb0eb982bf3281f1c3d825d3cc45d8c115642aecd67ee89d2b71"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite8.fsh"
+hash = "35682fa3fb071e53172e0721b7c97baa07867020fd350283afe7381787841a47"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite8.vsh"
+hash = "aa3d24c5067651fd7a429dd319ad15e240137e44fd7cf694f56e2bec51aeb908"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite9.fsh"
+hash = "a2096c4c8f41e6fb69f4516001cba4c3de181d8065c234f01e04b6b8f9e2ead7"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/composite9.vsh"
+hash = "ab6056b4380c57c5bebcfe09cd77a959ad3834c9ff64e94243cd8d41439de61c"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/deferred.fsh"
+hash = "fd8379fdddeb058aca10b98f8338c9325bf553b8a9c9d3e6599da784df763d60"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/deferred.vsh"
+hash = "162659e542758f57373c3455ff46e212a2a838cf4991212c37ba70bb8f586943"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/deferred1.fsh"
+hash = "11d7d62415d3ab4b6ac6662ca8612068a736407ef9610021e6bd6b77686634f0"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/deferred1.vsh"
+hash = "9a67431a7ce8d41630c0bfc0f1dfa12a23ab85054a1d7819829dea4f4467c21e"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/dh_terrain.fsh"
+hash = "e5d893314e82c0932d37e18fc756e7d670b583bdb5a14a22710225636d2ab2d7"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/dh_terrain.vsh"
+hash = "5dfc72acdf556a9390581bd0bddf915b43485e41e6c31d0227c717af5201f1c8"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/dh_water.fsh"
+hash = "eae9c81e8b522a2790c2c72858424e421f6c86d42e33f735690d86804183b540"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/dh_water.vsh"
+hash = "a5711f7cc77076f399bcfa77bc72b1743137cd651f16091b2487465c7f5e26b8"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/final.fsh"
+hash = "9f213f8ac75abfd0002c31ab99e9d042039ddd5754ec6f7bd3ce8a2d975d8fbf"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/final.vsh"
+hash = "646d8666e9eead7114febdb1381b0af86a19a624103a29fc40ea64c3445435a2"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_armor_glint.fsh"
+hash = "32e811b3025864963481994a0ff4ba59f913cd3416a34d5be0beef21cf54800d"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_armor_glint.vsh"
+hash = "b2e4370a1c5ef9702ce07d6cdd9f9ddf612030a9b7d1070a7cdec0a2cbfa0f84"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_basic.fsh"
+hash = "31ce61abf9b5ce11e27b2aaef0f9bfa26233fc6d3b8e08e2908788245e072f67"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_basic.vsh"
+hash = "9ed8ae5e844f1a193035d31650122fc7a4faaf47c6875b48907a99f6473f9fb7"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_beaconbeam.fsh"
+hash = "d99c4fc07d57177437042a9bb4015c45fb7a5306c6dbdcde9047ec1d79e776c9"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_beaconbeam.vsh"
+hash = "cacdb30330c55c45842c766c53dca496ae82a7f2e00a5d43506940c5f6080f1a"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_block.fsh"
+hash = "b7f342819752800daa10d56263adf3f6ea8a3760d5fee150c030fe00fd6c6ec9"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_block.vsh"
+hash = "2aa44188b2e69370d702e9377b56d85b3335ee535ee19f3e7f0b1f0ed620374e"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_block_translucent.fsh"
+hash = "3268abd336e2d25bb31b2d9b865c8754734b138031cd118787e8ef6b534baf05"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_block_translucent.vsh"
+hash = "d1a007dcdb2ef5d05037b74e2b4279c4bc9417d12ffdba9e9131ccc01b4b7d48"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_damagedblock.fsh"
+hash = "81a941dc46d34486e2112584d3a458882e8a981ee6f49d116aed1f3bebf8a045"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_damagedblock.vsh"
+hash = "8a7294f534d8955a9111591fd2b900e1dff6cd310d0b2ff96d6fa82b12b45a49"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_entities.fsh"
+hash = "7f4ed116dd4cb731175f710b032602362fcbd29659e281c1f5d1eaad40126131"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_entities.vsh"
+hash = "86af1ced64de3255d52215dc1283c185b4b7d3b7f40c041feb192237f7b94c9a"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_entities_glowing.fsh"
+hash = "98a5f42db2d07d4fcb6acd8a2aec22443ace778c2cc653148f83794b27b2f09f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_entities_glowing.vsh"
+hash = "491479dce079af7f2a6f053038c6e013fc9772c5923b225f0ca0289371741e63"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_entities_translucent.fsh"
+hash = "191980c58e519ae9bd2d410e77f63c0098e1c59c3009a8cf9c9fe4c42cd0ce79"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_entities_translucent.vsh"
+hash = "17393285a9426dca5b51037e133d9bd2e31eacba04781885b991882b7596942b"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_hand.fsh"
+hash = "2843a26404c1864e906c62cfeb5520061e3a0e5852d369e2ad4462cab75c7c0e"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_hand.vsh"
+hash = "e752b3f0b65a2711116c579aea2e2a2f0d97048b2f28d54ec8d200013b845170"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_hand_water.fsh"
+hash = "b8996b6a3c191c8a2198be016e174db34bde179bdcaa2bfaa08fb08e718cc628"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_hand_water.vsh"
+hash = "225b9d36830f004169c08d55d7b488143de7bff5967790892a5c1b72f13c07f6"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_skybasic.fsh"
+hash = "11403a84af9a8f792c7f8314e47a4baf15357794a103c7f46ad182e597f816d8"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_skybasic.vsh"
+hash = "71fb12008e1e39faf821eeac1026c05c879b823be7eccec6ad87a423cdcbf52f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_skytextured.fsh"
+hash = "11403a84af9a8f792c7f8314e47a4baf15357794a103c7f46ad182e597f816d8"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_skytextured.vsh"
+hash = "71fb12008e1e39faf821eeac1026c05c879b823be7eccec6ad87a423cdcbf52f"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_spidereyes.fsh"
+hash = "2571f13b24309a1c9b2b98498447cb31269650b8e2438dbdd7ddc4caf981ae03"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_spidereyes.vsh"
+hash = "7eb36b94722183f8570e14fb9b6a4a254fa93d51ffd0b478a6363c9577f6ab6b"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_terrain.fsh"
+hash = "87de52f3b1d0dbcc9d3e98c514092818965e4c57275324c32dc781b6930be25a"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_terrain.vsh"
+hash = "b7b27b5a033384b467ee3a36899b82eeb9f831b4276e83e4b18c24344df983c5"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_textured.fsh"
+hash = "5d56d122b564377edbaf51b45c07faf7bae3c0946af0348ffc36daf3f5a906ba"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_textured.vsh"
+hash = "c9266fe6941402ab8b3746690c14f8677ff85943d1eadb9569b14e9deea3c5a5"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_textured_lit.fsh"
+hash = "6044d4c77b22d50b505d0b28463fbef73ef14e7a07399dd2ad7d1ff19b9a94d5"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_textured_lit.vsh"
+hash = "34f8e39cc054c34fbe663e15b264835dd5ef6a9466fadf7f519662a6ba91b413"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_water.fsh"
+hash = "cc14c294de03d49227bf4c487eedfe9809ee445e1888a49a29861138ae1c25ae"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_water.vsh"
+hash = "eab0678cabcf435dc19e15a51a45e73f37e1c7a152306aa420b7a44f929f643d"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_weather.fsh"
+hash = "46d2ce73b33d6f1fd1dbcf9d3374e356e9d07baa69e72607b1e58fbb5846e8bd"
+
+[[files]]
+file = "shaderpacks/Bliss-Shader-For_ArdaCraft/shaders/world1/gbuffers_weather.vsh"
+hash = "953f17403bbc9abe7ec7c8ec2acc0db132b969dd2dd3a58e6ff350a66320b811"
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.2.2.zip"
+hash = "3b0cd5c36afebdcd74521a447ca5f2b0d6f9c1c8c8416a9f20d9bedc271a8e1c"
+
+[[files]]
+file = "shaderpacks/ComplementaryReimagined_r5.2.2.zip.txt"
+hash = "58cc5b9ddc588bf7e77c08ce73efb100fcd2e67ba4e50c8eeadcbb56784c4949"
