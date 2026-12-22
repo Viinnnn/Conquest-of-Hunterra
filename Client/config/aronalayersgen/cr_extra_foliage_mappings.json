@@ -1,0 +1,7 @@
+{
+  "_comment": "This file can be edited to customize mappings. Changes will be loaded on next startup.",
+  "mappings": {
+    "minecraft:dirt": "conquest:grass",
+    "minecraft:grass_block": "conquest:grass"
+  }
+}

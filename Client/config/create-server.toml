@@ -426,12 +426,12 @@
 	#[in Bytes]
 	#The maximum packet size uploaded Schematics are split into.
 	#Range: 256 ~ 32767
-	maxSchematicPacketSize = 1024
+	maxSchematicPacketSize = 32767
 	#.
 	#[in KiloBytes]
 	#The maximum allowed file size of uploaded Schematics.
 	#Range: > 16
-	maxTotalSchematicSize = 256
+	maxTotalSchematicSize = 32767
 
 	#.
 	#Schematicannon

@@ -1,0 +1,6 @@
+{
+  "numberOfCigsImmune": 16,
+  "respiratoryIssuesIncreasePercentage": 3.0,
+  "maxRespiratoryIssuesLevel": 4,
+  "respiratoryIssuesWeightMultiplier": 1.0
+}

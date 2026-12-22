@@ -1,6 +1,12 @@
 [secrets]
 	state_picker_gui = false
 
+[tutorials]
+	ignore_dependencies = true
+	ignore_intro = true
+	using_modpack = false
+	block_palette = false
+
 [palette]
 	#Controls how large items get when your cursor moves towards them
 	zoom_scale = 1.1
@@ -16,9 +22,3 @@
 	hovered_color = "#808080"
 	#The highlight color around the selected/dragged item
 	selected_color = "#FFFFFF"
-
-[tutorials]
-	block_palette = false
-	ignore_dependencies = true
-	ignore_intro = true
-	using_modpack = false

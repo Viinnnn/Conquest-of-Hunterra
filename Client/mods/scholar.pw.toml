@@ -1,0 +1,13 @@
+name = "Scholar"
+filename = "scholar-1.20.1-1.2.5.1-fabric.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "70ffd6310bdae0dac3c63c3aa422b0071754393f"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8613700
+project-id = 961802

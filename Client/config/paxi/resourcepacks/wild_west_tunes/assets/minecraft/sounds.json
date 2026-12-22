@@ -1,0 +1,238 @@
+{
+	"music.game": {
+		"sounds": [
+		  {
+		  	"name": "an_ordinary_day",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "calm2",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "comforting_memories",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "floating_dream",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "hal2",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "hal3",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "hal4",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "hal5",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "infinite_amethyst",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "left_to_bloom",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "nuance1",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "nuance2",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "one_more_day",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "piano1",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "piano2",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "piano3",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "wending",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "axolotl",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "dragon_fish",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "shuniji",
+		  	"stream": true
+		  }
+		]
+	},
+	"music.overworld.badlands": {
+		"sounds": [
+		  {
+		  	"name": "ancestry",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "calm6",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "hal1",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "stand_tall",
+		  	"stream": true
+		  }
+		]
+	},
+	"music.menu": {
+		"sounds": [
+		  {
+		  	"name": "wawawa",
+		  	"stream": true
+		  }
+		]
+	},
+	"music.overworld.meadow": {
+		"sounds": [
+		  {
+		  	"name": "calm4",
+		  	"stream": true
+		  }
+		]
+	},
+	"music.overworld.jagged_peaks": {
+		"sounds": [
+		  {
+		  	"name": "calm5",
+		  	"stream": true
+		  }
+		]
+	},
+	"music.overworld.swamp": {
+		"sounds": [
+		  {
+		  	"name": "aerie",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "firebugs",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "labyrinthine",
+		  	"stream": true
+		  }
+		]
+	},
+	"music.nether.basalt_deltas": {
+		"sounds": [
+		  {
+		  	"name": "nether1",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "nether2",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "nether3",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "nether4",
+		  	"stream": true
+		  }
+		]
+	},
+	"music.nether.crimson_forest": {
+		"sounds": [
+		  {
+		  	"name": "nether1",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "nether2",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "nether3",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "nether4",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "chrysopoeia",
+		  	"stream": true
+		  }
+		]
+	},
+	"music.nether.soul_sand_valley": {
+		"sounds": [
+		  {
+		  	"name": "nether1",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "nether2",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "nether3",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "nether4",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "so_below",
+		  	"stream": true
+		  }
+		]
+	},
+	"music.nether.nether_wastes": {
+		"sounds": [
+		  {
+		  	"name": "nether1",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "nether2",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "nether3",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "nether4",
+		  	"stream": true
+		  },
+		  {		  	
+                        "name": "rubedo",
+		  	"stream": true
+		  }
+		]
+	}
+}

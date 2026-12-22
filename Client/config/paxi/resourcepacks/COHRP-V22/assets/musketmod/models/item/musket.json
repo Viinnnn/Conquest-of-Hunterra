@@ -1,0 +1,31 @@
+{
+  "parent": "item/handheld",
+  "textures": {
+    "layer0": "musketmod:item/musket"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [-75, -90, -33],
+      "translation": [-0.75, -0.5, -3.45],
+      "scale": [1, 1, 0.7]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [104, -90, 55],
+      "translation": [-0.75, -0.5, 10.55],
+      "scale": [1, 1, 0.7]
+    },
+    "firstperson_righthand": {
+      "rotation": [20, -78, 53],
+      "translation": [3.75, 1.25, -5.25],
+      "scale": [1, 1, 0.5]
+    },
+    "firstperson_lefthand": {
+      "rotation": [14, 81, -53],
+      "translation": [2.25, 3.5, 0],
+      "scale": [1, 1, 0.5]
+    },
+    "fixed": {
+      "translation": [4, 4, -0.95]
+    }
+  }
+}

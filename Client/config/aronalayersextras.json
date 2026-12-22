@@ -1,0 +1,14 @@
+{
+  "enableGrassSpreading": true,
+  "enableMyceliumSpreading": true,
+  "enableSheepEatingGrassLayers": true,
+  "preventGrassDecay": true,
+  "enableLayersFallWithSand": true,
+  "enableBlockOffset": true,
+  "VanillaBlockOffset": true,
+  "AdditionalOffsetBlocks": [
+    "conquest:seagrass",
+    "conquest:tall_seagrass",
+    "minecraft:pink_petals"
+  ]
+}

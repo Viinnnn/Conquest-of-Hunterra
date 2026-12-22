@@ -1,0 +1,73 @@
+{
+	"credit": "Made with Blockbench",
+	"parent": "block/block",
+	"textures": {
+		"4": "create:block/schematicannon"
+	},
+	"elements": [
+		{
+			"name": "Cube",
+			"from": [4, 30, 4],
+			"to": [12, 32, 12],
+			"rotation": {"angle": 0, "axis": "z", "origin": [8, 15, 8]},
+			"faces": {
+				"north": {"uv": [11.5, 4.5, 15.5, 5.5], "texture": "#4"},
+				"east": {"uv": [11.5, 4.5, 15.5, 5.5], "texture": "#4"},
+				"south": {"uv": [11.5, 4.5, 15.5, 5.5], "texture": "#4"},
+				"west": {"uv": [11.5, 4.5, 15.5, 5.5], "texture": "#4"},
+				"up": {"uv": [4, 0, 8, 4], "texture": "#4"},
+				"down": {"uv": [4, 0, 8, 4], "texture": "#4"}
+			}
+		},
+		{
+			"name": "Cube",
+			"from": [4.5, 20, 4.5],
+			"to": [11.5, 31, 11.5],
+			"rotation": {"angle": 0, "axis": "z", "origin": [8, 15, 8]},
+			"faces": {
+				"north": {"uv": [8, 0, 11, 5.5], "texture": "#4"},
+				"east": {"uv": [8, 0, 11, 5.5], "texture": "#4"},
+				"south": {"uv": [8, 0, 11, 5.5], "texture": "#4"},
+				"west": {"uv": [8, 0, 11, 5.5], "texture": "#4"},
+				"up": {"uv": [4.25, 0.25, 7.75, 3.75], "texture": "#4"},
+				"down": {"uv": [4.25, 0.25, 7.75, 3.75], "texture": "#4"}
+			}
+		},
+		{
+			"name": "Cube",
+			"from": [3.5, 10, 3.5],
+			"to": [12.5, 20, 12.5],
+			"rotation": {"angle": 0, "axis": "z", "origin": [8, 15, 8]},
+			"faces": {
+				"north": {"uv": [16, 0, 11, 4.5], "rotation": 90, "texture": "#4"},
+				"east": {"uv": [16, 0, 11, 4.5], "rotation": 90, "texture": "#4"},
+				"south": {"uv": [16, 0, 11, 4.5], "rotation": 90, "texture": "#4"},
+				"west": {"uv": [16, 0, 11, 4.5], "rotation": 90, "texture": "#4"},
+				"up": {"uv": [11, 0, 16, 4.5], "texture": "#4"},
+				"down": {"uv": [11, 0, 16, 4.5], "texture": "#4"}
+			}
+		},
+		{
+			"name": "Cube",
+			"from": [6, 13, -1.5],
+			"to": [10, 17, 17.5],
+			"rotation": {"angle": 0, "axis": "z", "origin": [8, 15, 8]},
+			"faces": {
+				"north": {"uv": [4.25, 4.25, 5.75, 5.75], "texture": "#4"},
+				"east": {"uv": [8, 9.25, 16, 10.75], "texture": "#4"},
+				"south": {"uv": [4.25, 4.25, 5.75, 5.75], "texture": "#4"},
+				"west": {"uv": [8, 9.25, 16, 10.75], "texture": "#4"},
+				"up": {"uv": [8, 14, 16, 15.5], "rotation": 90, "texture": "#4"},
+				"down": {"uv": [8, 14, 16, 15.5], "rotation": 90, "texture": "#4"}
+			}
+		}
+	],
+	"groups": [
+		{
+			"name": "Pipe",
+			"origin": [8.5, 14.5, 8],
+			"color": 0,
+			"children": [0, 1, 2, 3]
+		}
+	]
+}

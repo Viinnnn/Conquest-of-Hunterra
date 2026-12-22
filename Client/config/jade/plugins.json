@@ -67,10 +67,10 @@
     "registry_name": "OFF",
     "mod_name": true
   },
-  "waystones": {
-    "waystone": true
-  },
   "balm": {
     "jade": true
+  },
+  "saddleup_naturalist": {
+    "mount_stats": true
   }
 }

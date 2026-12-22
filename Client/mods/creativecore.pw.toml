@@ -1,13 +1,13 @@
 name = "CreativeCore"
-filename = "CreativeCore_FABRIC_v2.12.34_mc1.20.1.jar"
+filename = "CreativeCore_FABRIC_v2.12.42_mc1.20.1.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "d6fd7ceb95052431a01c139c9ed242aa40895fe7"
+hash = "bb8c420d826ee7334fc470c4f73cc2d48a1cb358"
 mode = "metadata:curseforge"
 
 [update]
 [update.curseforge]
-file-id = 7005657
+file-id = 9542662
 project-id = 257814
