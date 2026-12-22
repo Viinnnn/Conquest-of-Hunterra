@@ -9993,22 +9993,6 @@ file = "config/paxi/resourcepacks/COHRP-V22/assets/farmersdelight/textures/block
 hash = "8d482b6bdbca4620b7360679746fa19c03f446a6bf6302048f5f65a423d7da87"
 
 [[files]]
-file = "config/paxi/resourcepacks/COHRP-V22/assets/farmersdelight/textures/block/rice_upper_crop_stage0.png"
-hash = "61fb84f4dff8f7f96f5e08a756fc4b0eee0f6ba046f33235dd349fb50b7bba4e"
-
-[[files]]
-file = "config/paxi/resourcepacks/COHRP-V22/assets/farmersdelight/textures/block/rice_upper_crop_stage1.png"
-hash = "d972b883dc89ed41e861b06c8c0828e5d8222a20e3495693b21101fd05dae488"
-
-[[files]]
-file = "config/paxi/resourcepacks/COHRP-V22/assets/farmersdelight/textures/block/rice_upper_crop_stage2.png"
-hash = "0fc191eac71c646813e659bffb4c52b9c0da364823ce62accfbb826de4a19495"
-
-[[files]]
-file = "config/paxi/resourcepacks/COHRP-V22/assets/farmersdelight/textures/block/rice_upper_crop_stage3.png"
-hash = "901c5573fb62db4b8d0753bb09f4174f845673e6066c1f60abee1f30b5ff26d5"
-
-[[files]]
 file = "config/paxi/resourcepacks/COHRP-V22/assets/farmersdelight/textures/block/rich_soil.png"
 hash = "48a07009fcd48629f81f7ac02c87a093cc6838112403a2408773be95d4ec0ed8"
 
@@ -34359,10 +34343,6 @@ hash = "6455379e5c13fafb4a28c2582257a9988ff59a2a49ac136f2ea5d3cad844f4ed"
 [[files]]
 file = "data/seasons_compat_warn.nbt"
 hash = "f11c375b883d031f02ab50242670ecddf252f392a5380a194958b4aba2904a63"
-
-[[files]]
-file = "emi.json"
-hash = "d7db754dbc96b9887b5d7885c9dfcedf74ef18e084ce4313d1b847b8601b1889"
 
 [[files]]
 file = "emotes/Amongus.wav"
