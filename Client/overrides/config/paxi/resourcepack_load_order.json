@@ -1,3 +1,15 @@
 {
-  "loadOrder": ["cowboy_hat", "thogsTextures"]
+  "loadOrder": [
+    "wild_west_tunes",
+    "COHRP-V22",
+    "Conquest Awakening 1.20-0.14.zip",
+    "Conquest NiftyCarts 1.20-0.1.2.zip",
+    "Conquest Small Ships 1.20-0.3.1.zip",
+    "ConquestCigs.zip",
+    "ConquestMusket3d.zip",
+    "CRRP-2.0.3+1.20.1.zip",
+    "S&CRP 1.20-1.1.1.zip",
+    "thogsTextures",
+    "Afixpack.zip"
+  ]
 }
