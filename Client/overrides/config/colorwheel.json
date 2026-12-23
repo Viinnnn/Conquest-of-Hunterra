@@ -1,5 +1,5 @@
 {
-  "alertIncompatiblePack": true,
+  "alertIncompatiblePack": false,
   "alertBrokenPack": true,
   "enableFallbackMode": false
 }
