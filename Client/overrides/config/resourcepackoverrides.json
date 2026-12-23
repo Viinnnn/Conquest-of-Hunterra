@@ -1,0 +1,77 @@
+{
+  "schema_version": "2",
+  "pack_overrides": {
+    "architects:architects_resource_pack": {
+      "hidden": true
+    },
+    "black_icons": {
+      "hidden": true
+    },
+    "classic_icons": {
+      "hidden": true
+    },
+    "conquest:conquest_jei": {
+      "hidden": true
+    },
+    "conquest:rp_crrp": {
+      "hidden": true
+    },
+    "continuity:default": {
+      "hidden": true
+    },
+    "continuity:glass_pane_culling_fix": {
+      "hidden": true
+    },
+    "file/Conquest Awakening 1.20-0.14.zip": {
+      "hidden": true
+    },
+    "file/Conquest Comes Alive 1.20-1.0.zip": {
+      "hidden": true
+    },
+    "file/Conquest NiftyCarts 1.20-0.1.2.zip": {
+      "hidden": true
+    },
+    "file/Conquest Small Ships 1.20-0.3.1.zip": {
+      "hidden": true
+    },
+    "file/S&CRP 1.20-1.2.1.zip": {
+      "hidden": true
+    },
+    "hearthfire:hearthfire_resource_pack": {
+      "hidden": true
+    },
+    "high_contrast": {
+      "hidden": true
+    },
+    "programmer_art": {
+      "hidden": true
+    },
+    "railways:green_signals": {
+      "hidden": true
+    },
+    "railways:legacy_palettes": {
+      "hidden": true
+    },
+    "railways:legacy_semaphore": {
+      "hidden": true
+    },
+    "scholar:chiseled_bookshelf_colored_books": {
+      "hidden": true
+    },
+    "scholar:colored_books": {
+      "hidden": true
+    },
+    "seasons:seasonal_lush_caves": {
+      "hidden": true
+    },
+    "white_icons": {
+      "hidden": true
+    },
+    "create:dynamic_data": {
+      "hidden": true
+    },
+    "vanilla": {
+      "hidden": true
+    }
+  }
+}
