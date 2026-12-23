@@ -42,7 +42,7 @@ ao:true
 prioritizeChunkUpdates:0
 biomeBlendRadius:2
 renderClouds:"false"
-resourcePacks:["vanilla","create:dynamic_data","fabric","Afixpack.zip","Conquest Awakening 1.20-0.14.zip","Conquest NiftyCarts 1.20-0.1.2.zip","Conquest Small Ships 1.20-0.3.1.zip","CRRP-2.0.3+1.20.1.zip","S\u0026CRP 1.20-1.1.1.zip","COHRP-V22","ConquestMusket3d.zip","wild_west_tunes.zip","ConquestCigs.zip","cowboy_hat"]
+resourcePacks:["vanilla","create:dynamic_data","fabric","wild_west_tunes","COHRP-V22","Conquest Awakening 1.20-0.14.zip","Conquest NiftyCarts 1.20-0.1.2.zip","Conquest Small Ships 1.20-0.3.1.zip","ConquestCigs.zip","ConquestMusket3d.zip","CRRP-2.0.3+1.20.1.zip","S\u0026CRP 1.20-1.1.1.zip","thogsTextures","Afixpack.zip"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
