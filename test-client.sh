@@ -6,7 +6,7 @@ ROOT="$(cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd)"
 PACK_DIR="$ROOT/Client"
 BUILD_DIR="$ROOT/build"
 
-PACK_NAME="Conquest-repo-test-instance"
+PACK_NAME="Conquest of Hunterra"
 INSTANCE_ID="Conquest-repo-test-instance"
 
 MRPACK="$BUILD_DIR/$PACK_NAME.mrpack"
